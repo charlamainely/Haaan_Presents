@@ -2,6 +2,8 @@
 
 21-slide research milestone update. Reporting period: November–December 2026. Presentation: 30 minutes; discussion: 15 minutes. Exact January date remains unconfirmed.
 
+Repository path: `presentations/scd-ai-mapping-milestone-2027-01/`. Keep future revisions in this folder; Git history tracks revisions without changing the URL. See the repository README for the shared naming convention.
+
 ## Open and present
 
 Double-click `index.html`. It is a self-contained, offline HTML Slides v0.9.5 presentation. No server, package install, external fonts or network access is required. The 1920 × 1080 reference canvas scales proportionally inside the browser with letterboxing on other aspect ratios.
