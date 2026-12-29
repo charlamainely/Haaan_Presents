@@ -1,0 +1,1664 @@
+Use the installed HTML Slides skill to design and implement a complete, browser-based research milestone presentation.
+
+Read and follow the HTML Slides skill instructions before beginning. Use the skill's native project structure, presentation controls, authoring conventions and export capabilities wherever available.
+
+Create the actual working presentation, including all 21 slides, styles, diagrams, navigation, speaker notes and supporting files. Do not stop at a proposal, wireframe or implementation plan.
+
+All research content required for this presentation is provided below. You do not need access to additional research documents.
+
+Where information or visual assets are unavailable, create clearly identified, editable placeholders. Do not invent research findings, statistics, quotations, citations or institutional information.
+
+# 1. PROJECT INFORMATION
+
+Presentation title:
+SCD AI Mapping Research
+
+Subtitle:
+What we teach, how we teach it, and how it affects employability
+
+Presentation type:
+Research Milestone Update
+
+Presentation date:
+January 2027
+[TODO: Confirm exact presentation date]
+
+Institution:
+RMIT University Vietnam
+School of Communication & Design (SCD)
+
+Research team:
+Dr Renick Bell — Chief Research Investigator
+Han Ly — Research Assistant
+
+Reporting period:
+November–December 2026
+
+Audience:
+Academic leadership team and internal research funders.
+
+Meeting duration:
+45 minutes in total.
+
+Presentation duration:
+Approximately 30 minutes, leaving 15 minutes for discussion and feedback.
+
+Number of slides:
+Exactly 21 slides, including the title and discussion slides.
+Do not add standalone section divider slides.
+
+Language:
+British/Australian English.
+Use spelling such as judgement, organisation, programme, prioritise and synthesise.
+
+Tone:
+Professional, academically credible, thoughtful, clear and accessible to senior academic management.
+
+The presentation should communicate intellectual progress, practical progress, methodological development, the institutional value of the research and the priorities for the next phase.
+
+It should acknowledge uncertainty and distinguish exploratory observations from established findings.
+
+# 2. OVERALL NARRATIVE
+
+The project began with the objective of understanding how AI is currently taught across the School of Communication & Design and how this affects graduate employability.
+
+During the first two months, foundational reading, stakeholder consultations and preliminary forecasting experiments have raised broader questions about how AI may change creative work, learning, assessment and the development of professional expertise.
+
+Three emerging tensions connect the presentation:
+
+1. Production and learning
+AI may accelerate creative production while changing the experiences through which students develop expertise.
+
+2. Automation and professional development
+AI may automate entry-level tasks through which junior practitioners traditionally develop professional competence.
+
+3. Technological development and curriculum planning
+AI capabilities may develop faster than universities can revise their curricula and teaching practices.
+
+An important emerging research question is:
+
+"How do we prepare students to exercise independent creative judgement in an environment where increasingly complex creative tasks can be delegated to AI?"
+
+This is an emerging research priority within the original project scope.
+
+The presentation should gradually build towards this question, demonstrate how it informs the research methodology, and conclude with actionable next steps and opportunities for leadership input.
+
+# 3. VISUAL AND ART DIRECTION
+
+Create a contemporary research presentation combining:
+
+- Swiss International Typographic Style
+- Editorial publication design
+- Contemporary academic research communication
+- Information design
+- RMIT-inspired institutional branding
+
+The presentation should feel as though it was designed by an experienced communication designer working within a university research environment.
+
+Aim for a confident, intelligent and carefully composed visual identity.
+
+## Visual characteristics
+
+- Strong typographic hierarchy.
+- Deliberate use of negative space.
+- Consistent modular grid.
+- Asymmetrical compositions where appropriate.
+- Oversized editorial headlines.
+- Thin rules and precise alignment.
+- Bold numerical typography.
+- Carefully designed tables.
+- Custom vector diagrams.
+- Restrained use of institutional colour.
+- Clear distinction between headings, research observations, examples and implications.
+- A consistent editorial system across the entire presentation.
+- Variation in composition and visual rhythm between slides.
+
+The deck should look cohesive without every slide using the same template.
+
+## Avoid
+
+- Generic corporate PowerPoint templates.
+- Excessive rounded rectangles.
+- Repetitive three-card or four-card layouts.
+- Dashboard-style interfaces.
+- Decorative gradient backgrounds.
+- Glassmorphism.
+- Drop shadows.
+- Excessive pill-shaped labels.
+- Random floating geometric decorations.
+- Generic AI imagery featuring robots, glowing brains, circuit boards or humanoid hands.
+- Decorative icons that do not communicate information.
+- Excessive use of emojis.
+- Unnecessary stock photography.
+- Overly futuristic cyberpunk aesthetics.
+- Large empty areas caused by insufficient content.
+- Tiny text caused by excessive content.
+- Repetitive slide layouts.
+
+# 4. BRAND AND DESIGN SYSTEM
+
+## Colour palette
+
+Use the following provisional RMIT-inspired design tokens.
+
+These are working colours for the prototype. Keep them centralised and editable so they can be replaced with verified institutional brand values later.
+
+--rmit-red: #E60028
+--rmit-navy: #000054
+--ink: #17171C
+--white: #FFFFFF
+--paper: #F5F5F3
+--secondary-text: #55565E
+--rule: #D2D3D8
+--light-blue: #E9EDF6
+--light-red: #FCE8EB
+
+Suggested usage:
+
+- White and off-white as the dominant backgrounds.
+- Navy for primary headings and important diagrams.
+- Red for emphasis, numbering, key concepts and important connections.
+- Dark navy backgrounds for selected high-impact slides.
+- Occasional full red backgrounds for major editorial moments, provided readability is maintained.
+- Avoid assigning a different accent colour to every research topic.
+
+Maintain sufficient text contrast throughout.
+
+## Typography
+
+Use a contemporary neo-grotesque sans-serif typeface.
+
+Preferred hierarchy:
+- Helvetica Neue
+- Arial
+- A locally available equivalent with similar proportions
+
+Use a consistent font family throughout.
+
+An optional monospaced typeface may be used sparingly for slide numbers, dates, section identifiers and figure labels.
+
+Avoid unnecessary external font dependencies.
+
+For a 1920 × 1080 reference canvas, use approximately:
+
+- Hero typography: 88–120px
+- Main slide titles: 56–76px
+- Secondary headings: 34–44px
+- Body text: 28–34px
+- Table text: 25–30px
+- Captions and metadata: 18–22px
+
+Adjust proportionally if the HTML Slides skill uses a different reference canvas.
+
+Prioritise readability when projected in a meeting room.
+
+## Layout system
+
+- 16:9 landscape composition.
+- Use a consistent 12-column grid.
+- Maintain generous outer margins.
+- Maintain a consistent baseline and spacing system.
+- Use a small recurring section identifier.
+- Include slide numbers formatted as 01 / 21.
+- Include a minimal running footer where appropriate.
+- Provide space for the official RMIT logo.
+
+Do not recreate or approximate the official RMIT logo.
+
+If the correct logo is unavailable, create a replaceable placeholder labelled:
+
+[OFFICIAL RMIT LOGO]
+
+Use a clean typographic institutional identifier until the logo is supplied.
+
+## Content density
+
+The presentation should be sufficiently informative to circulate as a standalone research update after the meeting.
+
+However, avoid excessive paragraphs or report-like walls of text.
+
+Aim for:
+
+- One main argument per slide.
+- Approximately 40–90 visible words on most content slides.
+- Up to approximately 110 words for necessary tables or detailed research summaries.
+- Considerably fewer words for editorial statement slides.
+- Clear visual hierarchy between primary and supporting content.
+
+Use speaker notes for extended explanations, methodological qualifications, examples and transitions.
+
+Preserve important research details even when they are moved into notes.
+
+# 5. TECHNICAL REQUIREMENTS
+
+## Presentation behaviour
+
+Build a browser-based HTML presentation with:
+
+- 16:9 landscape slides.
+- Responsive scaling to different browser dimensions.
+- Fullscreen presentation mode.
+- Keyboard navigation.
+- Previous and next slide controls.
+- Slide number indicator.
+- Direct navigation to individual slides where supported.
+- Presentation overview where supported.
+- Speaker notes where supported.
+- Reliable refresh and slide-position behaviour.
+- No scrolling within individual slides.
+- No clipped content or overlapping elements.
+- Readable rendering on a 14-inch laptop display and external presentation screens.
+
+Use the native HTML Slides capabilities whenever possible.
+
+## Motion and transitions
+
+Include subtle, professional animations.
+
+Examples:
+
+- Short opacity transitions.
+- Small vertical movements of approximately 8–16px.
+- Progressive introduction of diagram elements.
+- Sequential emphasis of related research observations.
+- Restrained transitions between sections.
+- Simple line-drawing animations for selected SVG diagrams.
+
+Use approximately 200–450ms animation durations.
+
+Avoid:
+
+- Dramatic zooms.
+- Bouncing effects.
+- Continuous movement.
+- Excessive staggered animations.
+- Typewriter effects.
+- Unnecessary parallax.
+- Animations that interfere with reading.
+
+Ensure slides are understandable in their fully revealed static state.
+
+Respect reduced-motion preferences.
+
+Avoid requiring too many additional clicks during presentation.
+
+## Export and portability
+
+The primary output is an HTML presentation for live browser delivery.
+
+Design the presentation so that it can later be exported or adapted into PowerPoint.
+
+Where supported by the installed skill:
+
+- Preserve editable text.
+- Use editable shapes and simple vector graphics.
+- Provide a PowerPoint export option.
+- Provide a print-friendly or PDF export mode.
+- Ensure all progressively revealed elements are visible in exported versions.
+
+Avoid technical choices that make future PowerPoint reconstruction unnecessarily difficult.
+
+If native PowerPoint export is unavailable, retain a clean, structured source format that can support later conversion.
+
+Do not claim that PowerPoint export is functional unless it has been implemented and tested.
+
+## Editability
+
+This is a working research deck and will undergo multiple rounds of revision.
+
+Make it easy for a designer and researcher to modify without rebuilding the presentation.
+
+Where compatible with the HTML Slides skill, provide:
+
+- Centralised design tokens.
+- Centralised typography and colour settings.
+- Reusable layout components.
+- Clearly separated slide sections.
+- Meaningful slide identifiers.
+- Editable HTML text.
+- Editable inline SVG diagrams.
+- A dedicated assets directory.
+- Clearly identified speaker notes.
+- A consistent placeholder system.
+- A README explaining how to present, edit and export.
+- A TODO file listing all unresolved information and missing assets.
+
+Use semantic, human-readable naming conventions.
+
+Avoid minified or unnecessarily complex code.
+
+Add comments identifying the beginning and end of each slide.
+
+Use consistent markers such as:
+
+TODO-CONTENT
+TODO-IMAGE
+TODO-DATA
+TODO-BRANDING
+TODO-VERIFY
+
+Provide an optional review mode that makes unresolved placeholders easy to identify.
+
+In normal presentation mode, keep placeholders visually clean and integrated into the layout.
+
+# 6. VISUAL ASSETS AND DATA INTEGRITY
+
+Create custom information graphics using HTML, CSS and editable SVG wherever appropriate.
+
+These may include:
+
+- Research framework diagrams.
+- Timelines.
+- Conceptual models.
+- Comparison tables.
+- Process diagrams.
+- Research methodology diagrams.
+- Relationship diagrams.
+- An iceberg diagram.
+- A forecasting horizon diagram.
+
+All diagrams must accurately represent the supplied information.
+
+Do not create arbitrary charts to fill space.
+
+Do not fabricate percentages, survey results, confidence intervals, effect sizes, sample sizes or quantitative findings.
+
+Use conceptual visualisations where quantitative evidence is unavailable.
+
+For unavailable photographs, documents, screenshots or experimental results, create labelled placeholder areas with the intended aspect ratio and a short description of the required asset.
+
+For example:
+
+[IMAGE PLACEHOLDER]
+Anonymised screenshot of an AI-assisted student prototype.
+Suggested aspect ratio 4:3.
+
+[DATA PLACEHOLDER]
+Insert verified synthetic Delphi comparison results after researcher review.
+
+Keep these placeholders replaceable without requiring layout reconstruction.
+
+# 7. PRESENTATION CONTENT
+
+Organise the 21 slides into six sections.
+
+01 — Research overview and objectives
+Slides 1–3
+
+02 — Progress to date
+Slides 4–5
+
+03 — Emerging insights and research questions
+Slides 6–12
+
+04 — Methodological development and experimentation
+Slides 13–17
+
+05 — Next steps and expected outcomes
+Slides 18–20
+
+06 — Discussion and feedback
+Slide 21
+
+Use the section identifiers as subtle recurring navigation elements.
+Do not insert additional section divider slides.
+
+==================================================
+SLIDE 01 — TITLE
+==================================================
+
+Title:
+SCD AI Mapping Research
+
+Subtitle:
+What we teach, how we teach it, and how it affects employability
+
+Supporting information:
+
+Research Milestone Update
+January 2027
+
+Dr Renick Bell
+Chief Research Investigator
+
+Han Ly
+Research Assistant
+
+School of Communication & Design
+RMIT University Vietnam
+
+Visual direction:
+
+Create a bold editorial opening composition.
+
+Use oversized typography, strong alignment and a restrained combination of RMIT red, navy and white.
+
+Develop a simple abstract mapping motif using interconnected lines, coordinates or typographic elements that can recur later in the deck.
+
+Keep it sophisticated and avoid generic technological imagery.
+
+Include an official logo placeholder.
+
+Speaker notes:
+
+Introduce the research team, the reporting period and the purpose of the milestone meeting.
+
+Explain that the presentation will cover progress since November, emerging questions, methodological development and priorities for the next phase.
+
+==================================================
+SLIDE 02 — RESEARCH RATIONALE
+==================================================
+
+Title:
+Why are we undertaking this research?
+
+Primary statement:
+
+How can SCD prepare students for a creative industry that may look substantially different by the time they graduate?
+
+Supporting content:
+
+- AI capabilities are developing rapidly, with considerable uncertainty surrounding their future trajectory.
+- Creative production workflows and professional roles are changing.
+- AI integration varies across disciplines, programmes and teaching practices.
+- Curriculum decisions need to account for current industry requirements and future developments.
+
+Closing statement:
+
+SCD needs an evidence-based understanding of its current position and how it should respond.
+
+Visual direction:
+
+Use an asymmetrical editorial layout.
+
+Give the central question substantial visual prominence.
+
+Create a simple relationship diagram connecting:
+
+AI development
+Creative industries
+Higher education
+Graduate employability
+
+The relationships should communicate mutual influence without implying established causal relationships.
+
+Speaker notes:
+
+Explain the difficulty of preparing students for professional environments several years in the future.
+
+Introduce the need to connect technological forecasting with curriculum research and employability evidence.
+
+==================================================
+SLIDE 03 — RESEARCH SCOPE
+==================================================
+
+Title:
+Five questions guide the research
+
+Present the following five numbered research questions:
+
+01 — Definition
+What do we mean by AI?
+
+02 — Future development
+How will AI develop, and what will that do to our industries?
+
+03 — Curriculum
+What do we teach about AI?
+
+04 — Pedagogy
+How do we teach it?
+
+05 — Employability
+How does that learning affect our graduates' employability?
+
+Supporting information:
+
+One-year funded research period.
+Three-year strategic roadmap.
+Forecasting horizons extending up to 20 years.
+
+Visual direction:
+
+Use a structured editorial list with prominent red numerals, navy headings and thin horizontal rules.
+
+The research questions should be immediately readable.
+
+Create a small secondary visual showing the distinction between the research duration, strategic planning horizon and forecasting horizons.
+
+Speaker notes:
+
+Explain how the five questions connect.
+
+The research aims to establish a curriculum baseline, identify gaps, understand industry requirements and develop evidence-informed recommendations for the School.
+
+==================================================
+SLIDE 04 — PROGRESS OVERVIEW
+==================================================
+
+Title:
+Progress at a glance
+
+Subtitle:
+November–December 2026
+
+Create a clean progress table with the following information.
+
+Research planning
+Expanded research proposal, objectives and evidence review
+Initial draft completed
+
+Literature review
+AI development, education, creative industries and employability
+Ongoing
+
+Stakeholder engagement
+Six exploratory consultations and one workshop synthesised
+Initial round completed
+
+Research methodology
+Forecasting, Delphi and scenario-based approaches
+In development
+
+Preliminary experimentation
+Four initial synthetic Delphi experiments
+Under review
+
+Research infrastructure
+Teams, SharePoint, documentation and reporting processes
+Established
+
+Research ethics
+Training and preparation
+In progress
+
+Dissemination
+Conference and journal opportunities
+Ongoing
+
+Visual direction:
+
+Design a restrained editorial table.
+
+Use text-based statuses and subtle colour emphasis.
+
+Include a prominent numerical summary where appropriate:
+
+06 consultations
+01 workshop
+04 preliminary experiments
+
+Do not use fabricated progress percentages, pie charts or completion bars.
+
+Speaker notes:
+
+Explain which activities have produced initial outputs and which will remain ongoing throughout the funded year.
+
+Clarify that the first two months have focused on building the evidence base and refining a feasible research design.
+
+TODO-VERIFY:
+Confirm all status descriptions before final presentation.
+
+==================================================
+SLIDE 05 — RESEARCH FOUNDATION
+==================================================
+
+Title:
+Building the research foundation
+
+Create two complementary content areas.
+
+01 — Literature and theoretical review
+
+- AI history, definitions and technical approaches.
+- Competing perspectives on future AI development.
+- Technology, society and human agency.
+- AI literacy and authentic assessment.
+- Creative work and employability.
+- Forecasting under uncertainty.
+
+02 — Exploratory consultations
+
+- Teaching staff across creative and communication disciplines.
+- AI integration and educational innovation.
+- Curriculum and industry research.
+- RMIT Library and student AI literacy.
+- AI and Authentic Assessment workshop.
+
+Key takeaway:
+
+These activities have helped identify assumptions to test, potential sources of evidence and practical challenges in conducting the research.
+
+Visual direction:
+
+Use a balanced two-column layout with clear typographic separation.
+
+Consider a narrow strip for replaceable document thumbnails, or a graphic suggesting the relationship between published evidence and institutional experience.
+
+Optional placeholders:
+
+[DOCUMENT — Research proposal and evidence review]
+[DOCUMENT — Preliminary consultation synthesis]
+[DOCUMENT — November progress report]
+
+Speaker notes:
+
+The exploratory synthesis covers six consultations and one workshop between 26 November and 16 December 2026.
+
+The consultations involved:
+
+- Dr Lena Bucatariu
+- Nick McIntosh
+- Luca Freitas Ribeiro
+- Tom Nguyen
+- Dr Trang Vo Thi Diem
+- RMIT Library colleagues Hien Tran and Phuc Trinh
+
+The AI and Authentic Assessment workshop was also included.
+
+These discussions provided preliminary perspectives and practical examples. They do not establish representative findings across SCD.
+
+==================================================
+SLIDE 06 — AI LITERACY
+==================================================
+
+Title:
+What counts as AI literacy?
+
+Introductory statement:
+
+Current conversations around AI education frequently focus on generative AI and proficiency with particular tools.
+
+Develop a conceptual framework containing three connected areas:
+
+01 — Using AI
+Operating tools, developing workflows and delegating tasks.
+
+02 — Understanding AI
+Recognising how systems work, their capabilities, limitations, training data and uncertainty.
+
+03 — Evaluating AI
+Checking reliability, identifying bias, exercising judgement and taking professional responsibility.
+
+Research question:
+
+What knowledge about AI will remain valuable to students even after the tools they learn today become obsolete?
+
+Visual direction:
+
+Create a custom three-part conceptual diagram.
+
+Use connected typographic layers, a continuum or a structured relationship diagram.
+
+Avoid generic overlapping circles unless they communicate the relationship clearly.
+
+Speaker notes:
+
+Explain that the curriculum audit may need to identify several forms of AI literacy.
+
+Students may be proficient with particular applications while having limited understanding of their limitations or professional implications.
+
+Introduce the potential research contribution concerning AI literacy beyond generative tools.
+
+==================================================
+SLIDE 07 — PRODUCTION AND LEARNING
+==================================================
+
+Title:
+AI accelerates production.
+What happens to learning?
+
+Present a comparison between potential opportunities and potential concerns.
+
+Opportunities:
+
+- Earlier working prototypes.
+- More time for experimentation and refinement.
+- Reduced technical barriers.
+- Access to more complex creative outcomes.
+
+Concerns:
+
+- Reduced foundational practice.
+- Fewer opportunities to learn through failure.
+- Difficulty diagnosing errors independently.
+- Finished work concealing gaps in understanding.
+
+Illustrative observation:
+
+In one teaching example, students reportedly developed a basic Unity player controller in approximately two weeks with early AI assistance, compared with around week six or seven in earlier teaching experience.
+
+Research question:
+
+Which difficulties in the creative process are productive learning experiences, and which can we safely remove?
+
+Visual direction:
+
+Create a two-column comparison with restrained editorial typography.
+
+Include a small illustrative timeline comparing the reported teaching experiences.
+
+Clearly label the timeline as an anecdotal classroom example.
+
+Do not calculate a percentage improvement or present this example as a controlled experiment.
+
+Optional image placeholder:
+
+[IMAGE — Anonymised Unity prototype or classroom example]
+
+Speaker notes:
+
+Explain the Unity example as one teaching observation.
+
+Additional examples include an animation student using AI to establish a Vietnamese village scene before refining culturally specific details, and an image-to-3D exercise where students explored generation while still developing their own model.
+
+Discuss the distinction between faster production and demonstrated learning.
+
+==================================================
+SLIDE 08 — HUMAN JUDGEMENT
+==================================================
+
+Title:
+Where does creative judgement come from?
+
+Primary statement:
+
+If AI performs the tasks through which students traditionally develop expertise, how will students develop the judgement required to supervise AI?
+
+Supporting concepts:
+
+Frame the problem.
+Define success.
+Evaluate alternatives.
+Recognise errors.
+Make contextual decisions.
+Take responsibility.
+
+Secondary statement:
+
+Students traditionally develop judgement through repeated practice, mistakes, feedback and professional experience.
+
+AI may change where and how these experiences occur.
+
+Visual direction:
+
+Make this one of the strongest editorial moments in the presentation.
+
+Use a full navy background, large white typography and restrained red emphasis.
+
+Give the primary question visual priority.
+
+The supporting concepts may appear as a carefully arranged sequence or typographic composition.
+
+Avoid illustrations that distract from the central question.
+
+Speaker notes:
+
+Explain how human judgement has emerged as an important connecting theme across the consultations, literature review and forecasting questions.
+
+Emphasise that judgement includes defining problems, evaluating outputs, understanding context and assuming responsibility for decisions.
+
+This is an emerging research priority that still requires empirical investigation.
+
+==================================================
+SLIDE 09 — ASSESSMENT
+==================================================
+
+Title:
+How do we recognise learning in AI-assisted work?
+
+Introductory statement:
+
+The quality of a finished creative outcome may provide limited evidence of what a student understands or can do independently.
+
+Practices identified through consultations:
+
+- Document decisions throughout the creative process.
+- Compare and justify alternative AI-generated outputs.
+- Use live questioning and oral defence.
+- Critique, diagnose and revise generated work.
+- Verify information against real-world evidence.
+- Test whether learning transfers to unfamiliar tasks.
+
+Research question:
+
+What evidence would demonstrate that a student has developed creative judgement?
+
+Visual direction:
+
+Create an editable process diagram showing potential evidence of learning across a creative workflow.
+
+Suggested sequence:
+
+Brief
+→ Delegation
+→ Production
+→ Evaluation
+→ Revision
+→ Justification
+
+Associate relevant assessment practices with the stages.
+
+Make clear that this is a proposed conceptual framework.
+
+Speaker notes:
+
+The workshop discussed monitoring, delegation, adaptation and ownership of decisions.
+
+One example involved students comparing an AI simulation with observations made in a physical store.
+
+Other examples included students generating multiple writing options and explaining their selection.
+
+Discuss limitations of relying entirely on oral defence and the importance of testing knowledge transfer.
+
+==================================================
+SLIDE 10 — CURRICULUM MAPPING
+==================================================
+
+Title:
+How much AI teaching is visible?
+
+Primary statement:
+
+A document-based curriculum audit may underestimate how AI is taught in practice.
+
+Create a conceptual iceberg diagram.
+
+Above the surface:
+Formally documented teaching
+
+- Course guides.
+- Learning outcomes.
+- Programme descriptions.
+- Assessment briefs.
+
+Below the surface:
+Teaching practices that may be less visible
+
+- Classroom demonstrations.
+- Miro boards and informal resources.
+- Studio conversations and feedback.
+- Student-led experimentation.
+- Instructions introduced during a semester.
+- Discipline-specific workflows.
+
+Research implication:
+
+Combine document analysis with staff consultation, learning materials and student perspectives.
+
+Visual direction:
+
+Create a sophisticated, minimal SVG iceberg.
+
+Use the waterline as an organising device for the two categories.
+
+The iceberg should look like an editorial information graphic.
+
+Avoid cartoon illustration styles.
+
+Do not assign quantitative proportions to the visible and less visible areas.
+
+Speaker notes:
+
+Explain that formal curriculum documents may capture intended learning outcomes while omitting individual teaching practices and emerging experimentation.
+
+This has direct implications for sampling, data collection and programme-level validation.
+
+==================================================
+SLIDE 11 — EMPLOYABILITY
+==================================================
+
+Title:
+What happens to entry-level creative work?
+
+Primary question:
+
+How will graduates gain professional experience if the tasks traditionally assigned to junior practitioners are increasingly automated?
+
+Supporting observations:
+
+- Employers may increasingly value the ability to work across creative roles.
+- Routine production tasks may become more automated.
+- Junior tasks have traditionally supported professional development.
+- Job advertisements may capture only part of changing workplace expectations.
+- Contextual understanding, communication and accountability may become increasingly important.
+
+Visual direction:
+
+Create a conceptual professional development pathway.
+
+Traditional pathway:
+
+Foundational skills
+→ Junior production tasks
+→ Feedback and experience
+→ Professional judgement
+→ Senior responsibility
+
+Visually highlight the potential disruption to junior production tasks.
+
+Use a dashed line or open question to indicate uncertainty.
+
+Avoid presenting the disappearance of junior jobs as an established fact.
+
+Speaker notes:
+
+Explain the relationship between entry-level work, mentorship, repeated practice and professional expertise.
+
+Discuss how changing workplace structures could affect what universities need to provide before graduation.
+
+Introduce the importance of investigating actual employer expectations through multiple sources.
+
+==================================================
+SLIDE 12 — STUDENT PREPAREDNESS
+==================================================
+
+Title:
+Frequent AI use does not guarantee AI literacy
+
+Supporting observations:
+
+- Students may struggle to identify credible sources.
+- AI-generated references may require additional verification.
+- Expectations surrounding AI use can vary across courses.
+- Some students encounter sophisticated AI tasks early in their studies.
+- Differences in access, prior knowledge and confidence may affect learning.
+
+Implications for SCD:
+
+- Investigate students' existing knowledge.
+- Identify opportunities for common introductory support.
+- Develop discipline-specific approaches.
+- Connect teaching with existing institutional resources.
+
+Research question:
+
+What minimum level of AI literacy should every SCD student develop, regardless of programme?
+
+Visual direction:
+
+Use a structured editorial layout with a strong headline.
+
+Create a conceptual learning progression:
+
+Shared foundations
+→ Discipline-specific application
+→ Independent professional judgement
+
+Show this as a proposed educational progression.
+
+Optional image placeholder:
+
+[IMAGE — RMIT Library AI literacy resource or learning material]
+
+Speaker notes:
+
+Draw on the RMIT Library consultation.
+
+Explain the distinction between frequent tool use, information literacy, verification skills and independent judgement.
+
+These observations require further investigation through direct engagement with students.
+
+==================================================
+SLIDE 13 — FORECASTING
+==================================================
+
+Title:
+Why is forecasting part of curriculum research?
+
+Primary statement:
+
+Curriculum decisions made today will affect graduates entering an industry several years from now.
+
+Present four perspectives on future AI development.
+
+Rapid technological advancement
+Creative production and professional roles may change substantially within a short period.
+
+Persistent technical limitations
+Some human capabilities and forms of expertise may remain difficult to automate.
+
+Uneven adoption
+Technical capability may advance faster than institutional, economic or professional adoption.
+
+Social and institutional influence
+Regulation, education, culture and organisational choices may shape how AI is used.
+
+Key takeaway:
+
+Our recommendations need to remain useful across several plausible futures.
+
+Visual direction:
+
+Create a branching future diagram originating from the present.
+
+Show several plausible development trajectories.
+
+Use conceptual lines without numerical axes, probability values or invented projections.
+
+Use research-publication-style annotations.
+
+Speaker notes:
+
+Introduce contrasting perspectives explored through readings, including Ray Kurzweil, Gary Marcus and Rodney Brooks.
+
+Discuss the difference between technical capability and real-world adoption.
+
+Mention instrumental, deterministic, substantive and constructivist-critical views of technology where useful.
+
+Explain why the research should examine assumptions underlying predictions.
+
+Do not invent direct quotations or bibliographic references.
+
+TODO-VERIFY:
+Add exact references to the relevant literature before circulation.
+
+==================================================
+SLIDE 14 — DELPHI METHOD
+==================================================
+
+Title:
+Exploring the Delphi method
+
+Definition:
+
+The Delphi method is a structured approach to gathering informed judgements through multiple rounds of questioning, feedback and reconsideration.
+
+Create an editable process diagram:
+
+01 — Select relevant expertise
+02 — Collect independent responses
+03 — Synthesise responses and disagreements
+04 — Provide structured feedback
+05 — Invite reconsideration
+06 — Analyse patterns and uncertainty
+
+Add a forecasting horizon diagram:
+
+1 year — Immediate developments
+2 years — Near-term teaching adjustments
+5 years — Curriculum and graduate preparedness
+10 years — Structural industry changes
+20 years — Longer-term possibilities
+
+Method under consideration:
+
+Delphi forecasting for nearer horizons, supported by scenario development for longer-term uncertainty.
+
+Visual direction:
+
+Combine a structured iterative process with a horizontal forecasting timeline.
+
+Use restrained animation to reveal the process.
+
+The timeline should communicate differing planning horizons without implying precise forecasting reliability.
+
+Speaker notes:
+
+Explain why the Delphi approach is of interest when expertise is distributed across disciplines and uncertain questions cannot be answered through existing evidence alone.
+
+Emphasise that disagreement and reasoning may be as informative as convergence.
+
+Explain that the feasibility of different forecasting horizons remains under investigation.
+
+==================================================
+SLIDE 15 — SYNTHETIC DELPHI EXPERIMENTS
+==================================================
+
+Title:
+Testing the research instruments
+
+Prominent numerical statement:
+
+04 initial synthetic Delphi experiments
+
+Purpose:
+
+- Pilot questionnaire designs.
+- Explore the influence of panel composition.
+- Identify ambiguous or overlapping questions.
+- Investigate different forecasting horizons.
+- Identify weaknesses before involving human participants.
+
+Preliminary methodological observations:
+
+- Responses appeared to converge towards conservative positions.
+- Numerical estimates may create unjustified precision.
+- Some questions captured overlapping concepts.
+- Longer-term predictions were sensitive to disruptive assumptions.
+- General AI expertise may provide insufficient creative industry context.
+
+Important qualification:
+
+Synthetic responses cannot establish expert consensus or verify what human experts believe.
+
+Visual direction:
+
+Use oversized numerical typography alongside a concise experimental summary.
+
+Include a replaceable horizontal or vertical figure area.
+
+[DATA PLACEHOLDER]
+Insert verified comparison of synthetic Delphi experiments after researcher review.
+
+Do not generate fictional experimental graphs, results or simulated quotations.
+
+Speaker notes:
+
+Explain that the experiments used AI-generated personas informed by publicly documented expert perspectives.
+
+The aim was to examine research design, question construction and method behaviour.
+
+The team is reviewing the outputs for errors, questionable claims and methodological limitations.
+
+Maintain a clear distinction between synthetic experimentation and human participant research.
+
+==================================================
+SLIDE 16 — RESEARCH DESIGN REFINEMENT
+==================================================
+
+Title:
+How the experiments are shaping our research design
+
+Create a two-column table headed:
+
+Issue identified
+Proposed refinement
+
+Include the following rows:
+
+Limited creative expertise
+Include creative practitioners with AI knowledge.
+
+Limited educational perspectives
+Include experts in creative higher education.
+
+Conservative convergence
+Test smaller panels with strongly contrasting positions.
+
+Restrictive numerical questions
+Develop open-ended, non-leading questions.
+
+Ambiguous human involvement
+Separate responsibility, review effort and decision-making authority.
+
+Long-term uncertainty
+Explore scenarios and disruptive developments.
+
+Supporting information:
+
+Proposed synthetic panel variations:
+
+100 AI researchers and thinkers
+100 creative industry experts
+100 creative higher education experts
+20 individuals representing contrasting positions
+
+Questionnaire development:
+
+30 proposed open-ended questions addressing creative work, learning, judgement and employability.
+
+Visual direction:
+
+Use a structured editorial comparison table.
+
+Place the panel variations in a secondary typographic strip or compact numerical composition.
+
+Avoid displaying the panel sizes as participation counts or confirmed recruitment.
+
+If the complete content becomes too dense, move additional panel descriptions into speaker notes.
+
+Speaker notes:
+
+Clarify that the directories consist of real people whose published perspectives may inform synthetic persona development.
+
+They have not been recruited as human participants.
+
+Explain the proposal to compare different synthetic panel compositions and question formats before determining what is practical for human participants.
+
+The open-ended question bank is intended to support medium-term forecasting while allowing respondents to discuss other time horizons.
+
+==================================================
+SLIDE 17 — INTEGRATED METHODOLOGY
+==================================================
+
+Title:
+Bringing the research strands together
+
+Create a central research framework diagram.
+
+Six research strands:
+
+01 — Literature and evidence review
+What is known and where uncertainty remains.
+
+02 — Forecasting and scenarios
+What developments we may need to prepare for.
+
+03 — Curriculum mapping
+What SCD currently teaches.
+
+04 — Staff consultations
+How teaching and assessment occur in practice.
+
+05 — Student research
+What students experience, understand and need.
+
+06 — Industry and employment research
+What graduates may be expected to do professionally.
+
+All six strands contribute to:
+
+Integrated analysis
+
+Identify alignment, gaps, emerging risks and opportunities.
+
+Final output:
+
+Evidence-informed recommendations for SCD.
+
+Visual direction:
+
+This should be one of the most carefully designed diagrams in the deck.
+
+Create a clear, editable SVG or HTML relationship diagram.
+
+Use a convergence structure with the six strands feeding into integrated analysis and then recommendations.
+
+Ensure labels remain legible.
+
+Avoid excessive intersecting lines.
+
+Visually distinguish planned research activities from activities already underway.
+
+Speaker notes:
+
+Explain how the forecasting work connects to the original mapping objectives.
+
+The research will compare what is currently taught, what students experience, what industry expects and what future changes could affect those expectations.
+
+The proposed mixed-methods design will be refined according to feasibility and available evidence.
+
+==================================================
+SLIDE 18 — NEXT PHASE
+==================================================
+
+Title:
+Priorities for the next research phase
+
+Subtitle:
+Proposed activities | January–March 2027
+
+Present the following workstreams:
+
+Research design
+Refine research questions, scope and feasible Year 1 methods.
+
+Forecasting
+Review synthetic Delphi results and test revised panels and questions.
+
+Human participant research
+Develop participant information, question rationale and a proposed Delphi procedure.
+
+Curriculum mapping
+Develop a coding framework and pilot selected course materials.
+
+Stakeholder engagement
+Identify further staff, student and industry perspectives.
+
+Research ethics
+Progress relevant documentation and approvals.
+
+Dissemination
+Develop preliminary paper outlines and identify suitable publication opportunities.
+
+Reporting
+Maintain monthly progress updates and research documentation.
+
+Visual direction:
+
+Create a structured work plan or roadmap.
+
+Group activities into coherent workstreams.
+
+If using a January–March timeline, treat individual month allocations as provisional.
+
+Do not invent confirmed deadlines or dependencies.
+
+Add editable placeholders for dates where required.
+
+[TODO-DATA — Confirm activity scheduling]
+
+Speaker notes:
+
+Explain that these priorities represent a proposed work plan.
+
+Human participant research remains subject to appropriate ethics approval.
+
+The next phase should establish practical methods for collecting evidence and testing the emerging research questions.
+
+==================================================
+SLIDE 19 — EXPECTED OUTPUTS
+==================================================
+
+Title:
+What will the research deliver?
+
+Organise the slide into two areas.
+
+For the School of Communication & Design:
+
+- A baseline map of AI teaching and learning.
+- Identification of curriculum gaps and existing good practices.
+- Recommendations for AI literacy and discipline-specific competencies.
+- Guidance for teaching and assessment.
+- Insights into graduate employability.
+- A proposed three-year strategic roadmap.
+
+For the wider research community:
+
+Potential publications and conference presentations exploring:
+
+- AI literacy beyond generative tools.
+- Human judgement in AI-assisted creative practice.
+- Foundational skills and professional development.
+- Synthetic Delphi methodology.
+- Curriculum planning under technological uncertainty.
+
+Visual direction:
+
+Give institutional deliverables greater visual prominence than publication opportunities.
+
+Consider an editorial composition resembling a research publication cover, with replaceable mock document thumbnails.
+
+Optional placeholders:
+
+[DOCUMENT — Curriculum mapping report]
+[DOCUMENT — Recommendations and strategic roadmap]
+
+If mock covers are created, identify them as illustrative proposed outputs.
+
+Speaker notes:
+
+Explain how the findings could support programme managers, teaching staff, academic leadership and institutional planning.
+
+Clarify that publication topics are provisional and will depend on the strength of available evidence and suitable publication opportunities.
+
+==================================================
+SLIDE 20 — CHALLENGES AND SUPPORT
+==================================================
+
+Title:
+What will help the research succeed?
+
+Create a structured comparison of research challenges and possible institutional support.
+
+Rapid changes in AI capabilities
+Establish a process for reviewing assumptions and monitoring developments.
+
+Limited visibility of teaching practices
+Facilitate access to relevant staff and teaching materials.
+
+Variation across disciplines
+Support programme-level consultation and validation.
+
+Access to industry perspectives
+Identify industry partners, employers and advisory boards.
+
+Student participation
+Support appropriate recruitment following ethics approval.
+
+Broad research scope within a funded year
+Confirm priorities and agree on the most valuable deliverables.
+
+Visual direction:
+
+Use a restrained, management-facing composition.
+
+Make the potential requests for support easy to identify.
+
+Highlight the following three areas:
+
+Access
+Participation
+Prioritisation
+
+Avoid framing every challenge as a critical project risk.
+
+Speaker notes:
+
+Explain where academic leadership can help remove practical barriers.
+
+Invite guidance on balancing the breadth of the research with the available time and resources.
+
+These are potential areas of support, subject to discussion.
+
+==================================================
+SLIDE 21 — DISCUSSION
+==================================================
+
+Title:
+Discussion and feedback
+
+Display the following questions:
+
+01
+Which research outcomes would be most valuable to SCD over the next 12 months?
+
+02
+Which programmes or courses should we prioritise when piloting the curriculum mapping process?
+
+03
+Which human capabilities should SCD prioritise developing as AI becomes more capable?
+
+04
+Which industry partners could help us investigate changing expectations of graduates?
+
+05
+How can we ensure that the recommendations are practical for programme managers and teaching staff?
+
+Closing information:
+
+Dr Renick Bell
+Han Ly
+
+SCD AI Mapping Research
+RMIT University Vietnam
+
+Optional placeholder:
+
+[LINK OR QR CODE — Research SharePoint site]
+
+Visual direction:
+
+Return to the visual language of the opening slide.
+
+Use a strong navy or red background with accessible contrasting typography.
+
+Present the five questions as an elegant numbered editorial list.
+
+Keep the slide readable while it remains on screen during the discussion.
+
+Do not create a separate thank-you slide.
+
+Speaker notes:
+
+Thank the academic leadership team for their support.
+
+Invite discussion and prioritisation of the next research phase.
+
+Allow approximately 15 minutes for feedback and questions.
+
+# 8. SPEAKER NOTES AND PRESENTATION TIMING
+
+Include editable speaker notes for every slide.
+
+Develop the supplied speaker notes into natural speaking points.
+
+Avoid reading the slide text verbatim.
+
+Use concise paragraphs or bullet points suitable for a presenter.
+
+Include:
+
+- Suggested presenter.
+- Estimated speaking time.
+- Main talking points.
+- Supporting examples.
+- Research qualifications where necessary.
+- A short transition into the following slide.
+
+Suggested time allocation:
+
+Slides 1–3:
+Research overview — 3 minutes.
+
+Slides 4–5:
+Progress to date — 3 minutes.
+
+Slides 6–12:
+Emerging insights — 11 minutes.
+
+Slides 13–17:
+Methodological development — 8 minutes.
+
+Slides 18–20:
+Next steps and expected outcomes — 5 minutes.
+
+Slide 21:
+Discussion — 15 minutes outside the presentation time.
+
+Suggested presenter allocation:
+
+Slides 1–3:
+Renick
+
+Slides 4–12:
+Han
+
+Slides 13–15:
+Renick
+
+Slides 16–17:
+Han
+
+Slides 18–20:
+Renick
+
+Slide 21:
+Both
+
+Keep presenter allocation editable and hidden from the audience-facing presentation.
+
+# 9. RESEARCH INTEGRITY AND SOURCE NOTES
+
+The presentation is based on internal working materials.
+
+Use the following source descriptions for internal speaker notes and source tracking where relevant:
+
+- SCD AI Mapping research proposal and evidence review, working draft v2.10, 16 November 2026.
+- AI Mapping Research November 2026 progress report.
+- SCD AI Mapping Preliminary Scoping Synthesis, covering 26 November–16 December 2026.
+- Weekly research meeting minutes, 21 December 2026.
+- Preliminary synthetic Delphi experiments and review.
+- Synthetic panel candidate directories and questionnaire development.
+- Foundational readings on AI development, technological perspectives and forecasting.
+
+Do not invent direct quotations from these documents.
+
+Do not invent academic citations, DOIs, URLs or page references.
+
+Do not claim that the underlying documents have been independently verified.
+
+Do not present:
+
+- Preliminary consultations as representative School-wide findings.
+- Anecdotal classroom observations as controlled evidence.
+- Synthetic personas as actual participants.
+- Synthetic Delphi responses as verified expert forecasts.
+- Proposed activities as completed work.
+- Candidate directories as recruited panels.
+- Potential publication topics as accepted publications.
+- Planned recommendations as established conclusions.
+
+Use subtle source descriptions or evidence-status labels where appropriate, without cluttering the presentation.
+
+# 10. QUALITY ASSURANCE
+
+After generating the presentation, inspect the rendered output.
+
+Use the browser preview or available browser automation tools to check every slide.
+
+Test the presentation at common viewport sizes, including:
+
+- 1920 × 1080
+- 1440 × 900
+- 1366 × 768
+
+Verify:
+
+- Exactly 21 slides.
+- Correct slide order.
+- Consistent typography.
+- Consistent margins and grid alignment.
+- No overflowing content.
+- No clipped text.
+- No overlapping labels or diagrams.
+- No broken images.
+- No missing fonts that damage the layout.
+- No unexpected browser scrolling.
+- Readable text contrast.
+- Functional keyboard controls.
+- Functional navigation.
+- Correct animation behaviour.
+- Fully revealed static export state.
+- Correct placeholder behaviour.
+- Editable speaker notes.
+- Legible diagrams.
+- Appropriate distinction between exploratory observations and research findings.
+
+Capture screenshots of all slides if supported.
+
+Review the slides together as a contact sheet to assess visual rhythm, consistency and variety.
+
+If a slide is too dense, improve the layout, shorten visible copy or transfer secondary explanations to speaker notes.
+
+Do not solve overflow problems by reducing text to an unreadable size.
+
+If any problems are identified, correct them and inspect the affected slides again.
+
+# 11. EXPECTED DELIVERABLES
+
+Provide the complete working HTML Slides project.
+
+Include, where supported:
+
+1. A fully functional 21-slide HTML presentation.
+2. Centralised styles and design tokens.
+3. Reusable layout components.
+4. Editable diagrams.
+5. An organised assets directory.
+6. Speaker notes for all slides.
+7. A README with instructions for opening, presenting, editing and exporting.
+8. A TODO file containing unresolved information and missing assets.
+9. A slide contact sheet or preview screenshots.
+10. A print-friendly version or export configuration.
+11. A PowerPoint export option if supported by the installed skill.
+
+Keep the implementation compatible with the installed HTML Slides environment.
+
+At the end, provide a short summary of:
+
+- The files created.
+- How to launch the presentation.
+- How to navigate and access speaker notes.
+- How to modify the design system.
+- How to replace placeholders.
+- Available export options.
+- Any limitations or unverified information.
+
+Proceed with building the complete presentation now.
+
+Make reasonable design decisions independently.
+
+Use placeholders for unresolved research information or missing assets instead of pausing implementation to request clarification.

@@ -1,0 +1,467 @@
+[
+  {
+    "title": "SCD AI Mapping Research",
+    "body": "<div class=\"title-grid\"><div><h1>SCD AI<br>Mapping<br><em>Research</em></h1><p class=\"title-sub\">What we teach, how we teach it,<br>and how it affects employability</p></div><div class=\"title-side\"><p class=\"eyebrow\">Research Milestone Update</p><p class=\"date\">January 2027</p><svg viewBox=\"0 0 800 430\" role=\"img\" aria-label=\"Mapping teaching, creative work and judgement\"><title>Mapping teaching, creative work and judgement</title><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M80 80H380V220H670M80 80V350H480V220M380 80H670V350H480\"/><path d=\"M80 350L380 80M380 220L670 350\" stroke-dasharray=\"6 8\"/></g><g fill=\"#E60028\"><rect x=\"73\" y=\"73\" width=\"14\" height=\"14\"/><rect x=\"373\" y=\"73\" width=\"14\" height=\"14\"/><rect x=\"663\" y=\"213\" width=\"14\" height=\"14\"/><rect x=\"73\" y=\"343\" width=\"14\" height=\"14\"/><rect x=\"473\" y=\"343\" width=\"14\" height=\"14\"/><rect x=\"373\" y=\"213\" width=\"14\" height=\"14\"/><rect x=\"663\" y=\"343\" width=\"14\" height=\"14\"/></g><g fill=\"currentColor\" font-size=\"20\"><text x=\"95\" y=\"64\">TEACHING</text><text x=\"495\" y=\"205\">CREATIVE WORK</text><text x=\"95\" y=\"385\">JUDGEMENT</text></g></svg><div class=\"team\"><p><b>Dr Renick Bell</b><br>Chief Research Investigator</p><p><b>Han Ly</b><br>Research Assistant</p></div></div></div><div class=\"institution\">School of Communication &amp; Design · RMIT University Vietnam <span data-todo=\"TODO-BRANDING\">[OFFICIAL RMIT LOGO]</span></div>",
+    "cls": "opening",
+    "status": "",
+    "section": 1,
+    "notes": {
+      "title": "SCD AI Mapping Research",
+      "script": "We are reporting on the first two months of SCD AI Mapping Research, covering November and December 2026. Our starting point is what we teach about AI, how that learning takes place and its relationship with graduate employability. Today we will share the foundation we have built, the questions that are emerging and the methods we are developing. We would welcome guidance on priorities for the next phase.",
+      "notes": [
+        "Introduce the research team, the reporting period and the purpose of the milestone meeting.",
+        "Explain that the presentation will cover progress since November, emerging questions, methodological development and priorities for the next phase."
+      ],
+      "presenter": "Renick",
+      "estimatedSeconds": 60,
+      "transition": "The rationale begins with the professional world our students will enter.",
+      "source": "Supplied project brief; internal working materials, not independently verified.",
+      "qualification": "",
+      "suppliedSlideBrief": "Title:\nSCD AI Mapping Research\n\nSubtitle:\nWhat we teach, how we teach it, and how it affects employability\n\nSupporting information:\n\nResearch Milestone Update\nJanuary 2027\n\nDr Renick Bell\nChief Research Investigator\n\nHan Ly\nResearch Assistant\n\nSchool of Communication & Design\nRMIT University Vietnam\n\nVisual direction:\n\nCreate a bold editorial opening composition.\n\nUse oversized typography, strong alignment and a restrained combination of RMIT red, navy and white.\n\nDevelop a simple abstract mapping motif using interconnected lines, coordinates or typographic elements that can recur later in the deck.\n\nKeep it sophisticated and avoid generic technological imagery.\n\nInclude an official logo placeholder.\n\nSpeaker notes:\n\nIntroduce the research team, the reporting period and the purpose of the milestone meeting.\n\nExplain that the presentation will cover progress since November, emerging questions, methodological development and priorities for the next phase."
+    }
+  },
+  {
+    "title": "Why are we undertaking this research?",
+    "body": "<div class=\"columns \"><div><p class=\"lead\">How can SCD prepare students for a creative industry that may look substantially different by the time they graduate?</p><p class=\"takeaway\">SCD needs an evidence-based understanding of its current position and how it should respond.</p></div><div><svg viewBox=\"0 0 800 430\" role=\"img\" aria-label=\"Mutual influences, not established causal relationships\"><title>Mutual influences, not established causal relationships</title><g fill=\"none\" stroke=\"#000054\" stroke-width=\"2\"><path d=\"M120 70H650V340H120Z\"/><path d=\"M120 70L650 340M650 70L120 340\" stroke-dasharray=\"5 7\"/></g><rect x=\"0\" y=\"35\" width=\"250\" height=\"65\" fill=\"#E9EDF6\"/><text x=\"125\" y=\"75\" text-anchor=\"middle\" fill=\"#000054\" font-size=\"24\">AI development</text><rect x=\"520\" y=\"35\" width=\"250\" height=\"65\" fill=\"#E9EDF6\"/><text x=\"645\" y=\"75\" text-anchor=\"middle\" fill=\"#000054\" font-size=\"24\">Creative industries</text><rect x=\"0\" y=\"305\" width=\"250\" height=\"65\" fill=\"#E9EDF6\"/><text x=\"125\" y=\"345\" text-anchor=\"middle\" fill=\"#000054\" font-size=\"24\">Higher education</text><rect x=\"520\" y=\"305\" width=\"250\" height=\"65\" fill=\"#E9EDF6\"/><text x=\"645\" y=\"345\" text-anchor=\"middle\" fill=\"#000054\" font-size=\"24\">Graduate employability</text></svg><ul><li>Rapid capability development; uncertain trajectories.</li><li>Changing creative workflows and professional roles.</li><li>Uneven integration across disciplines and programmes.</li><li>Curriculum choices must consider current and future needs.</li></ul></div></div>",
+    "cls": "",
+    "status": "Research rationale · relationships to investigate",
+    "section": 1,
+    "notes": {
+      "title": "Why are we undertaking this research?",
+      "script": "The challenge is temporal as well as educational. Students starting now will enter professional settings several years from now, so current tool proficiency alone may be an incomplete basis for planning. We need to connect technological forecasting with evidence about teaching, learning and employment. The diagram describes relationships to investigate; it does not establish causality.",
+      "notes": [
+        "Explain the difficulty of preparing students for professional environments several years in the future.",
+        "Introduce the need to connect technological forecasting with curriculum research and employability evidence."
+      ],
+      "presenter": "Renick",
+      "estimatedSeconds": 60,
+      "transition": "Next: Five questions guide the research",
+      "source": "Supplied project brief; internal working materials, not independently verified.",
+      "qualification": "Research rationale · relationships to investigate",
+      "suppliedSlideBrief": "Title:\nWhy are we undertaking this research?\n\nPrimary statement:\n\nHow can SCD prepare students for a creative industry that may look substantially different by the time they graduate?\n\nSupporting content:\n\n- AI capabilities are developing rapidly, with considerable uncertainty surrounding their future trajectory.\n- Creative production workflows and professional roles are changing.\n- AI integration varies across disciplines, programmes and teaching practices.\n- Curriculum decisions need to account for current industry requirements and future developments.\n\nClosing statement:\n\nSCD needs an evidence-based understanding of its current position and how it should respond.\n\nVisual direction:\n\nUse an asymmetrical editorial layout.\n\nGive the central question substantial visual prominence.\n\nCreate a simple relationship diagram connecting:\n\nAI development\nCreative industries\nHigher education\nGraduate employability\n\nThe relationships should communicate mutual influence without implying established causal relationships.\n\nSpeaker notes:\n\nExplain the difficulty of preparing students for professional environments several years in the future.\n\nIntroduce the need to connect technological forecasting with curriculum research and employability evidence."
+    }
+  },
+  {
+    "title": "Five questions guide the research",
+    "body": "<div class=\"research-list\"><div><span>01</span><b>Definition</b><p>What do we mean by AI?</p></div><div><span>02</span><b>Future development</b><p>How will AI develop, and what will that do to our industries?</p></div><div><span>03</span><b>Curriculum</b><p>What do we teach about AI?</p></div><div><span>04</span><b>Pedagogy</b><p>How do we teach it?</p></div><div><span>05</span><b>Employability</b><p>How does that learning affect our graduates’ employability?</p></div></div><div class=\"horizons\"><p><b>1 year</b>Funded research</p><p><b>3 years</b>Strategic roadmap</p><p><b>Up to 20 years</b>Forecasting horizons</p></div>",
+    "cls": "",
+    "status": "",
+    "section": 1,
+    "notes": {
+      "title": "Five questions guide the research",
+      "script": "These questions connect a curriculum baseline to the conditions in which graduates may work. We will identify what is taught, how it is taught and where evidence suggests gaps or useful practice. The funded research lasts one year. The proposed strategic roadmap spans three years. Forecasting looks further ahead to test assumptions, rather than extending the funded project or promising reliable long-range predictions.",
+      "notes": [
+        "Explain how the five questions connect.",
+        "The research aims to establish a curriculum baseline, identify gaps, understand industry requirements and develop evidence-informed recommendations for the School."
+      ],
+      "presenter": "Renick",
+      "estimatedSeconds": 60,
+      "transition": "Next: Progress at a glance",
+      "source": "Supplied project brief; internal working materials, not independently verified.",
+      "qualification": "",
+      "suppliedSlideBrief": "Title:\nFive questions guide the research\n\nPresent the following five numbered research questions:\n\n01 — Definition\nWhat do we mean by AI?\n\n02 — Future development\nHow will AI develop, and what will that do to our industries?\n\n03 — Curriculum\nWhat do we teach about AI?\n\n04 — Pedagogy\nHow do we teach it?\n\n05 — Employability\nHow does that learning affect our graduates' employability?\n\nSupporting information:\n\nOne-year funded research period.\nThree-year strategic roadmap.\nForecasting horizons extending up to 20 years.\n\nVisual direction:\n\nUse a structured editorial list with prominent red numerals, navy headings and thin horizontal rules.\n\nThe research questions should be immediately readable.\n\nCreate a small secondary visual showing the distinction between the research duration, strategic planning horizon and forecasting horizons.\n\nSpeaker notes:\n\nExplain how the five questions connect.\n\nThe research aims to establish a curriculum baseline, identify gaps, understand industry requirements and develop evidence-informed recommendations for the School."
+    }
+  },
+  {
+    "title": "Progress at a glance",
+    "body": "<div class=\"stat-strip\"><p><b>06</b>exploratory consultations</p><p><b>01</b>workshop synthesised</p><p><b>04</b>preliminary experiments</p></div><table><thead><tr><th>Workstream</th><th>Focus</th><th>Current status</th></tr></thead><tbody><tr><td>Research planning</td><td>Expanded proposal, objectives and evidence review</td><td>Initial draft completed</td></tr><tr><td>Literature review</td><td>AI development, education, creative work and employability</td><td>Ongoing</td></tr><tr><td>Stakeholder engagement</td><td>Six consultations and one workshop synthesised</td><td>Initial round completed</td></tr><tr><td>Research methodology</td><td>Forecasting, Delphi and scenarios</td><td>In development</td></tr><tr><td>Preliminary experimentation</td><td>Four synthetic Delphi experiments</td><td>Under review</td></tr><tr><td>Research infrastructure</td><td>Teams, SharePoint, documentation and reporting</td><td>Established</td></tr><tr><td>Research ethics</td><td>Training and preparation</td><td>In progress</td></tr><tr><td>Dissemination</td><td>Conference and journal opportunities</td><td>Ongoing</td></tr></tbody></table><p class=\"caption\">November–December 2026 · <span data-todo=\"TODO-VERIFY\">Status descriptions to confirm before presentation.</span></p>",
+    "cls": "progress-slide",
+    "status": "Working progress summary · verification pending",
+    "section": 2,
+    "notes": {
+      "title": "Progress at a glance",
+      "script": "The first two months have focused on establishing the evidence base and a feasible research design. Planning has produced an initial draft, infrastructure is established and an exploratory consultation round has been synthesised. Literature review, ethics preparation and dissemination work continue. The four experiments are methodological pilots whose outputs remain under review. These status descriptions should be confirmed before the meeting.",
+      "notes": [
+        "Explain which activities have produced initial outputs and which will remain ongoing throughout the funded year.",
+        "Clarify that the first two months have focused on building the evidence base and refining a feasible research design.",
+        "TODO-VERIFY:\nConfirm all status descriptions before final presentation."
+      ],
+      "presenter": "Han",
+      "estimatedSeconds": 90,
+      "transition": "Next: Building the research foundation",
+      "source": "Supplied project brief; internal working materials, not independently verified.",
+      "qualification": "Working progress summary · verification pending",
+      "suppliedSlideBrief": "Title:\nProgress at a glance\n\nSubtitle:\nNovember–December 2026\n\nCreate a clean progress table with the following information.\n\nResearch planning\nExpanded research proposal, objectives and evidence review\nInitial draft completed\n\nLiterature review\nAI development, education, creative industries and employability\nOngoing\n\nStakeholder engagement\nSix exploratory consultations and one workshop synthesised\nInitial round completed\n\nResearch methodology\nForecasting, Delphi and scenario-based approaches\nIn development\n\nPreliminary experimentation\nFour initial synthetic Delphi experiments\nUnder review\n\nResearch infrastructure\nTeams, SharePoint, documentation and reporting processes\nEstablished\n\nResearch ethics\nTraining and preparation\nIn progress\n\nDissemination\nConference and journal opportunities\nOngoing\n\nVisual direction:\n\nDesign a restrained editorial table.\n\nUse text-based statuses and subtle colour emphasis.\n\nInclude a prominent numerical summary where appropriate:\n\n06 consultations\n01 workshop\n04 preliminary experiments\n\nDo not use fabricated progress percentages, pie charts or completion bars.\n\nSpeaker notes:\n\nExplain which activities have produced initial outputs and which will remain ongoing throughout the funded year.\n\nClarify that the first two months have focused on building the evidence base and refining a feasible research design.\n\nTODO-VERIFY:\nConfirm all status descriptions before final presentation."
+    }
+  },
+  {
+    "title": "Building the research foundation",
+    "body": "<div class=\"columns \"><div><p class=\"eyebrow\">01 / Literature and theoretical review</p><ul><li>AI history, definitions and technical approaches.</li><li>Competing perspectives on future development.</li><li>Technology, society and human agency.</li><li>AI literacy and authentic assessment.</li><li>Creative work and employability.</li><li>Forecasting under uncertainty.</li></ul></div><div><p class=\"eyebrow\">02 / Exploratory consultations</p><ul><li>Creative and communication teaching staff.</li><li>AI integration and educational innovation.</li><li>Curriculum and industry research.</li><li>RMIT Library and student AI literacy.</li><li>AI and Authentic Assessment workshop.</li></ul><p class=\"caption\">26 November–16 December 2026</p></div></div><div class=\"question\">A foundation for identifying assumptions to test, evidence to collect and practical research challenges.</div>",
+    "cls": "",
+    "status": "Exploratory synthesis · not representative of SCD",
+    "section": 2,
+    "notes": {
+      "title": "Building the research foundation",
+      "script": "The scoping synthesis covers six consultations and one workshop between 26 November and 16 December. We spoke with Dr Lena Bucatariu, Nick McIntosh, Luca Freitas Ribeiro, Tom Nguyen, Dr Trang Vo Thi Diem, and Library colleagues Hien Tran and Phuc Trinh. These perspectives help us locate promising questions and practical examples. They are preliminary and do not represent School-wide findings.",
+      "notes": [
+        "The exploratory synthesis covers six consultations and one workshop between 26 November and 16 December 2026.",
+        "The consultations involved:",
+        "Dr Lena Bucatariu\n- Nick McIntosh\n- Luca Freitas Ribeiro\n- Tom Nguyen\n- Dr Trang Vo Thi Diem\n- RMIT Library colleagues Hien Tran and Phuc Trinh",
+        "The AI and Authentic Assessment workshop was also included.",
+        "These discussions provided preliminary perspectives and practical examples. They do not establish representative findings across SCD."
+      ],
+      "presenter": "Han",
+      "estimatedSeconds": 90,
+      "transition": "Next: What counts as AI literacy?",
+      "source": "Supplied summary of SCD AI Mapping Preliminary Scoping Synthesis, 26 November–16 December 2026; research proposal and evidence review, working draft v2.10, 16 November 2026.",
+      "qualification": "Exploratory synthesis · not representative of SCD",
+      "suppliedSlideBrief": "Title:\nBuilding the research foundation\n\nCreate two complementary content areas.\n\n01 — Literature and theoretical review\n\n- AI history, definitions and technical approaches.\n- Competing perspectives on future AI development.\n- Technology, society and human agency.\n- AI literacy and authentic assessment.\n- Creative work and employability.\n- Forecasting under uncertainty.\n\n02 — Exploratory consultations\n\n- Teaching staff across creative and communication disciplines.\n- AI integration and educational innovation.\n- Curriculum and industry research.\n- RMIT Library and student AI literacy.\n- AI and Authentic Assessment workshop.\n\nKey takeaway:\n\nThese activities have helped identify assumptions to test, potential sources of evidence and practical challenges in conducting the research.\n\nVisual direction:\n\nUse a balanced two-column layout with clear typographic separation.\n\nConsider a narrow strip for replaceable document thumbnails, or a graphic suggesting the relationship between published evidence and institutional experience.\n\nOptional placeholders:\n\n[DOCUMENT — Research proposal and evidence review]\n[DOCUMENT — Preliminary consultation synthesis]\n[DOCUMENT — November progress report]\n\nSpeaker notes:\n\nThe exploratory synthesis covers six consultations and one workshop between 26 November and 16 December 2026.\n\nThe consultations involved:\n\n- Dr Lena Bucatariu\n- Nick McIntosh\n- Luca Freitas Ribeiro\n- Tom Nguyen\n- Dr Trang Vo Thi Diem\n- RMIT Library colleagues Hien Tran and Phuc Trinh\n\nThe AI and Authentic Assessment workshop was also included.\n\nThese discussions provided preliminary perspectives and practical examples. They do not establish representative findings across SCD."
+    }
+  },
+  {
+    "title": "What counts as AI literacy?",
+    "body": "<p class=\"intro\">Tool proficiency is one part of a broader educational question.</p><div class=\"sequence literacy\"><div><span>01</span><strong>Using AI</strong><p>Operate tools, develop workflows and delegate tasks.</p></div><div><span>02</span><strong>Understanding AI</strong><p>Recognise how systems work, their capabilities, limitations, training data and uncertainty.</p></div><div><span>03</span><strong>Evaluating AI</strong><p>Check reliability and bias; exercise judgement and take professional responsibility.</p></div></div><div class=\"question\">What knowledge about AI will remain valuable after today’s tools become obsolete?</div>",
+    "cls": "",
+    "status": "Proposed conceptual framework",
+    "section": 3,
+    "notes": {
+      "title": "What counts as AI literacy?",
+      "script": "A curriculum audit may need to distinguish several forms of AI literacy. Being able to operate an application is valuable, but it does not necessarily show an understanding of its limitations or the professional consequences of using it. This three-part framework is a conceptual starting point. We will investigate whether it helps describe what is taught and what students need.",
+      "notes": [
+        "Explain that the curriculum audit may need to identify several forms of AI literacy.",
+        "Students may be proficient with particular applications while having limited understanding of their limitations or professional implications.",
+        "Introduce the potential research contribution concerning AI literacy beyond generative tools."
+      ],
+      "presenter": "Han",
+      "estimatedSeconds": 85,
+      "transition": "Next: AI accelerates production. What happens to learning?",
+      "source": "Supplied project brief; internal working materials, not independently verified.",
+      "qualification": "Proposed conceptual framework",
+      "suppliedSlideBrief": "Title:\nWhat counts as AI literacy?\n\nIntroductory statement:\n\nCurrent conversations around AI education frequently focus on generative AI and proficiency with particular tools.\n\nDevelop a conceptual framework containing three connected areas:\n\n01 — Using AI\nOperating tools, developing workflows and delegating tasks.\n\n02 — Understanding AI\nRecognising how systems work, their capabilities, limitations, training data and uncertainty.\n\n03 — Evaluating AI\nChecking reliability, identifying bias, exercising judgement and taking professional responsibility.\n\nResearch question:\n\nWhat knowledge about AI will remain valuable to students even after the tools they learn today become obsolete?\n\nVisual direction:\n\nCreate a custom three-part conceptual diagram.\n\nUse connected typographic layers, a continuum or a structured relationship diagram.\n\nAvoid generic overlapping circles unless they communicate the relationship clearly.\n\nSpeaker notes:\n\nExplain that the curriculum audit may need to identify several forms of AI literacy.\n\nStudents may be proficient with particular applications while having limited understanding of their limitations or professional implications.\n\nIntroduce the potential research contribution concerning AI literacy beyond generative tools."
+    }
+  },
+  {
+    "title": "AI accelerates production. What happens to learning?",
+    "body": "<div class=\"columns \"><div><p class=\"eyebrow\">Potential opportunities</p><ul><li>Earlier working prototypes.</li><li>More experimentation and refinement.</li><li>Reduced technical barriers.</li><li>Access to more complex outcomes.</li></ul></div><div><p class=\"eyebrow\">Potential concerns</p><ul><li>Reduced foundational practice.</li><li>Fewer opportunities to learn through failure.</li><li>Difficulty diagnosing errors independently.</li><li>Finished work concealing gaps in understanding.</li></ul></div></div><div class=\"anecdote\"><b>Anecdotal classroom example / basic Unity player controller</b><div class=\"anecdote-lines\"><p><span>Early AI assistance</span><strong>Approximately week 2</strong></p><p><span>Earlier teaching experience</span><strong>Around week 6–7</strong></p></div><small>Reported teaching observation; not a controlled comparison.</small></div><div class=\"question\">Which creative difficulties are productive learning experiences, and which can we safely remove?</div>",
+    "cls": "",
+    "status": "Potential effects · anecdotal example; no causal claim",
+    "section": 3,
+    "notes": {
+      "title": "AI accelerates production. What happens to learning?",
+      "script": "In one teaching example, a basic Unity player controller was reportedly developed in about two weeks with early AI assistance, compared with around week six or seven in earlier teaching experience. This is an anecdote, not a measured treatment effect. Other examples include establishing a Vietnamese village scene before refining culturally specific details, and exploring image-to-3D generation while developing a student-made model. Faster production raises a research question about what learning is retained or displaced.",
+      "notes": [
+        "Explain the Unity example as one teaching observation.",
+        "Additional examples include an animation student using AI to establish a Vietnamese village scene before refining culturally specific details, and an image-to-3D exercise where students explored generation while still developing their own model.",
+        "Discuss the distinction between faster production and demonstrated learning."
+      ],
+      "presenter": "Han",
+      "estimatedSeconds": 105,
+      "transition": "Next: Where does creative judgement come from?",
+      "source": "Supplied project brief; internal working materials, not independently verified.",
+      "qualification": "Potential effects · anecdotal example; no causal claim",
+      "suppliedSlideBrief": "Title:\nAI accelerates production.\nWhat happens to learning?\n\nPresent a comparison between potential opportunities and potential concerns.\n\nOpportunities:\n\n- Earlier working prototypes.\n- More time for experimentation and refinement.\n- Reduced technical barriers.\n- Access to more complex creative outcomes.\n\nConcerns:\n\n- Reduced foundational practice.\n- Fewer opportunities to learn through failure.\n- Difficulty diagnosing errors independently.\n- Finished work concealing gaps in understanding.\n\nIllustrative observation:\n\nIn one teaching example, students reportedly developed a basic Unity player controller in approximately two weeks with early AI assistance, compared with around week six or seven in earlier teaching experience.\n\nResearch question:\n\nWhich difficulties in the creative process are productive learning experiences, and which can we safely remove?\n\nVisual direction:\n\nCreate a two-column comparison with restrained editorial typography.\n\nInclude a small illustrative timeline comparing the reported teaching experiences.\n\nClearly label the timeline as an anecdotal classroom example.\n\nDo not calculate a percentage improvement or present this example as a controlled experiment.\n\nOptional image placeholder:\n\n[IMAGE — Anonymised Unity prototype or classroom example]\n\nSpeaker notes:\n\nExplain the Unity example as one teaching observation.\n\nAdditional examples include an animation student using AI to establish a Vietnamese village scene before refining culturally specific details, and an image-to-3D exercise where students explored generation while still developing their own model.\n\nDiscuss the distinction between faster production and demonstrated learning."
+    }
+  },
+  {
+    "title": "Where does creative judgement come from?",
+    "body": "<p class=\"hero-question\">If AI performs the tasks through which students traditionally develop expertise, how will students develop the judgement required to supervise AI?</p><div class=\"judgement-words\"><span>Frame the problem</span><span>Define success</span><span>Evaluate alternatives</span><span>Recognise errors</span><span>Make contextual decisions</span><span>Take responsibility</span></div><p class=\"statement-support\">Judgement develops through practice, mistakes, feedback and experience. AI may change where and how these experiences occur.</p>",
+    "cls": "navy editorial",
+    "status": "Emerging research priority · requires empirical investigation",
+    "section": 3,
+    "notes": {
+      "title": "Where does creative judgement come from?",
+      "script": "Human judgement is emerging as a connecting theme, rather than a settled finding. It includes framing a problem, choosing what success means, evaluating alternatives and taking responsibility in context. Traditionally, repeated practice, mistakes and feedback have supported these capabilities. We want to understand how students develop independent creative judgement when increasingly complex tasks can be delegated to AI. That question remains within the original project scope and needs empirical investigation.",
+      "notes": [
+        "Explain how human judgement has emerged as an important connecting theme across the consultations, literature review and forecasting questions.",
+        "Emphasise that judgement includes defining problems, evaluating outputs, understanding context and assuming responsibility for decisions.",
+        "This is an emerging research priority that still requires empirical investigation."
+      ],
+      "presenter": "Han",
+      "estimatedSeconds": 100,
+      "transition": "Next: How do we recognise learning in AI-assisted work?",
+      "source": "Supplied project brief; internal working materials, not independently verified.",
+      "qualification": "Emerging research priority · requires empirical investigation",
+      "suppliedSlideBrief": "Title:\nWhere does creative judgement come from?\n\nPrimary statement:\n\nIf AI performs the tasks through which students traditionally develop expertise, how will students develop the judgement required to supervise AI?\n\nSupporting concepts:\n\nFrame the problem.\nDefine success.\nEvaluate alternatives.\nRecognise errors.\nMake contextual decisions.\nTake responsibility.\n\nSecondary statement:\n\nStudents traditionally develop judgement through repeated practice, mistakes, feedback and professional experience.\n\nAI may change where and how these experiences occur.\n\nVisual direction:\n\nMake this one of the strongest editorial moments in the presentation.\n\nUse a full navy background, large white typography and restrained red emphasis.\n\nGive the primary question visual priority.\n\nThe supporting concepts may appear as a carefully arranged sequence or typographic composition.\n\nAvoid illustrations that distract from the central question.\n\nSpeaker notes:\n\nExplain how human judgement has emerged as an important connecting theme across the consultations, literature review and forecasting questions.\n\nEmphasise that judgement includes defining problems, evaluating outputs, understanding context and assuming responsibility for decisions.\n\nThis is an emerging research priority that still requires empirical investigation."
+    }
+  },
+  {
+    "title": "How do we recognise learning in AI-assisted work?",
+    "body": "<p class=\"intro\">A finished creative outcome may provide limited evidence of independent understanding.</p><div class=\"sequence assessment\"><div><span>01</span><strong>Brief</strong><p>Document decisions</p></div><div><span>02</span><strong>Delegation</strong><p>Explain task choices</p></div><div><span>03</span><strong>Production</strong><p>Compare alternatives</p></div><div><span>04</span><strong>Evaluation</strong><p>Verify and diagnose</p></div><div><span>05</span><strong>Revision</strong><p>Critique and adapt</p></div><div><span>06</span><strong>Justification</strong><p>Defend and transfer</p></div></div><div class=\"columns \"><div><ul><li>Live questioning and oral defence.</li><li>Compare and justify generated alternatives.</li><li>Verify against real-world evidence.</li></ul></div><div><p class=\"aside\">Proposed evidence framework across the creative process.</p></div></div><div class=\"question\">What evidence would demonstrate that a student has developed creative judgement?</div>",
+    "cls": "",
+    "status": "Consultation-informed practices · proposed conceptual framework",
+    "section": 3,
+    "notes": {
+      "title": "How do we recognise learning in AI-assisted work?",
+      "script": "The consultations and workshop suggest examining decisions throughout a workflow. Examples included comparing an AI simulation with observations in a physical store, and explaining the selection between generated writing options. Oral defence may reveal reasoning, but it has limitations and should not become the only evidence. We also need to test whether students can transfer what they have learned to unfamiliar tasks.",
+      "notes": [
+        "The workshop discussed monitoring, delegation, adaptation and ownership of decisions.",
+        "One example involved students comparing an AI simulation with observations made in a physical store.",
+        "Other examples included students generating multiple writing options and explaining their selection.",
+        "Discuss limitations of relying entirely on oral defence and the importance of testing knowledge transfer."
+      ],
+      "presenter": "Han",
+      "estimatedSeconds": 95,
+      "transition": "Next: How much AI teaching is visible?",
+      "source": "Supplied project brief; internal working materials, not independently verified.",
+      "qualification": "Consultation-informed practices · proposed conceptual framework",
+      "suppliedSlideBrief": "Title:\nHow do we recognise learning in AI-assisted work?\n\nIntroductory statement:\n\nThe quality of a finished creative outcome may provide limited evidence of what a student understands or can do independently.\n\nPractices identified through consultations:\n\n- Document decisions throughout the creative process.\n- Compare and justify alternative AI-generated outputs.\n- Use live questioning and oral defence.\n- Critique, diagnose and revise generated work.\n- Verify information against real-world evidence.\n- Test whether learning transfers to unfamiliar tasks.\n\nResearch question:\n\nWhat evidence would demonstrate that a student has developed creative judgement?\n\nVisual direction:\n\nCreate an editable process diagram showing potential evidence of learning across a creative workflow.\n\nSuggested sequence:\n\nBrief\n→ Delegation\n→ Production\n→ Evaluation\n→ Revision\n→ Justification\n\nAssociate relevant assessment practices with the stages.\n\nMake clear that this is a proposed conceptual framework.\n\nSpeaker notes:\n\nThe workshop discussed monitoring, delegation, adaptation and ownership of decisions.\n\nOne example involved students comparing an AI simulation with observations made in a physical store.\n\nOther examples included students generating multiple writing options and explaining their selection.\n\nDiscuss limitations of relying entirely on oral defence and the importance of testing knowledge transfer."
+    }
+  },
+  {
+    "title": "How much AI teaching is visible?",
+    "body": "<div class=\"columns \"><div><svg viewBox=\"0 0 800 430\" role=\"img\" aria-label=\"Conceptual iceberg; areas do not represent quantitative proportions\"><title>Conceptual iceberg; areas do not represent quantitative proportions</title><path d=\"M350 35L480 165H230Z\" fill=\"#E60028\"/><path d=\"M230 165H480L550 310L390 415L170 300Z\" fill=\"#000054\"/><path d=\"M20 165H760\" stroke=\"#17171C\" stroke-width=\"2\"/><text x=\"35\" y=\"145\" fill=\"#55565E\" font-size=\"20\">DOCUMENTED</text><text x=\"35\" y=\"200\" fill=\"#55565E\" font-size=\"20\">LESS VISIBLE</text><path d=\"M358 70L310 150M320 210L390 360L475 270\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"2\" opacity=\".5\"/></svg></div><div><p class=\"eyebrow\">Above the surface / formally documented</p><p class=\"\">Course guides · learning outcomes · programme descriptions · assessment briefs</p><hr><p class=\"eyebrow\">Below the surface / less visible practice</p><p class=\"\">Classroom demonstrations · Miro boards and informal resources · studio conversations and feedback · student experimentation · mid-semester instructions · discipline-specific workflows.</p></div></div><div class=\"question\">Combine document analysis with staff consultation, learning materials and student perspectives.</div>",
+    "cls": "",
+    "status": "Conceptual mapping challenge · diagram not to scale",
+    "section": 3,
+    "notes": {
+      "title": "How much AI teaching is visible?",
+      "script": "A document audit gives us a necessary but potentially incomplete view. Course guides and assessment briefs may capture intended learning while missing demonstrations, feedback and activities introduced during a semester. The iceberg is a conceptual device; its areas do not quantify either category. This affects how we sample evidence, collect learning materials and validate the map at programme level.",
+      "notes": [
+        "Explain that formal curriculum documents may capture intended learning outcomes while omitting individual teaching practices and emerging experimentation.",
+        "This has direct implications for sampling, data collection and programme-level validation."
+      ],
+      "presenter": "Han",
+      "estimatedSeconds": 90,
+      "transition": "Next: What happens to entry-level creative work?",
+      "source": "Supplied project brief; internal working materials, not independently verified.",
+      "qualification": "Conceptual mapping challenge · diagram not to scale",
+      "suppliedSlideBrief": "Title:\nHow much AI teaching is visible?\n\nPrimary statement:\n\nA document-based curriculum audit may underestimate how AI is taught in practice.\n\nCreate a conceptual iceberg diagram.\n\nAbove the surface:\nFormally documented teaching\n\n- Course guides.\n- Learning outcomes.\n- Programme descriptions.\n- Assessment briefs.\n\nBelow the surface:\nTeaching practices that may be less visible\n\n- Classroom demonstrations.\n- Miro boards and informal resources.\n- Studio conversations and feedback.\n- Student-led experimentation.\n- Instructions introduced during a semester.\n- Discipline-specific workflows.\n\nResearch implication:\n\nCombine document analysis with staff consultation, learning materials and student perspectives.\n\nVisual direction:\n\nCreate a sophisticated, minimal SVG iceberg.\n\nUse the waterline as an organising device for the two categories.\n\nThe iceberg should look like an editorial information graphic.\n\nAvoid cartoon illustration styles.\n\nDo not assign quantitative proportions to the visible and less visible areas.\n\nSpeaker notes:\n\nExplain that formal curriculum documents may capture intended learning outcomes while omitting individual teaching practices and emerging experimentation.\n\nThis has direct implications for sampling, data collection and programme-level validation."
+    }
+  },
+  {
+    "title": "What happens to entry-level creative work?",
+    "body": "<p class=\"lead narrow\">How will graduates gain experience if traditional junior tasks are increasingly automated?</p><div class=\"sequence pathway\"><div><span>01</span><strong>Foundational skills</strong></div><div><span>02</span><strong>Junior production tasks</strong><p>Potential automation disruption</p></div><div><span>03</span><strong>Feedback and experience</strong></div><div><span>04</span><strong>Professional judgement</strong></div><div><span>05</span><strong>Senior responsibility</strong></div></div><div class=\"columns \"><div><ul><li>Employers may value work across creative roles.</li><li>Routine production may become more automated.</li><li>Junior tasks have supported professional development.</li></ul></div><div><ul><li>Job advertisements show only part of workplace expectations.</li><li>Context, communication and accountability may gain importance.</li></ul></div></div>",
+    "cls": "",
+    "status": "Conceptual professional pathway · future disruption uncertain",
+    "section": 3,
+    "notes": {
+      "title": "What happens to entry-level creative work?",
+      "script": "Entry-level tasks have often provided a setting for mentorship, repeated practice and feedback. If some tasks change or are automated, the pathway into professional competence may also change. We are not claiming that junior jobs will disappear. We need evidence from employers and other sources, beyond job advertisements, about how roles and expectations are changing and what universities may need to provide before graduation.",
+      "notes": [
+        "Explain the relationship between entry-level work, mentorship, repeated practice and professional expertise.",
+        "Discuss how changing workplace structures could affect what universities need to provide before graduation.",
+        "Introduce the importance of investigating actual employer expectations through multiple sources."
+      ],
+      "presenter": "Han",
+      "estimatedSeconds": 95,
+      "transition": "Next: Frequent AI use does not guarantee AI literacy",
+      "source": "Supplied project brief; internal working materials, not independently verified.",
+      "qualification": "Conceptual professional pathway · future disruption uncertain",
+      "suppliedSlideBrief": "Title:\nWhat happens to entry-level creative work?\n\nPrimary question:\n\nHow will graduates gain professional experience if the tasks traditionally assigned to junior practitioners are increasingly automated?\n\nSupporting observations:\n\n- Employers may increasingly value the ability to work across creative roles.\n- Routine production tasks may become more automated.\n- Junior tasks have traditionally supported professional development.\n- Job advertisements may capture only part of changing workplace expectations.\n- Contextual understanding, communication and accountability may become increasingly important.\n\nVisual direction:\n\nCreate a conceptual professional development pathway.\n\nTraditional pathway:\n\nFoundational skills\n→ Junior production tasks\n→ Feedback and experience\n→ Professional judgement\n→ Senior responsibility\n\nVisually highlight the potential disruption to junior production tasks.\n\nUse a dashed line or open question to indicate uncertainty.\n\nAvoid presenting the disappearance of junior jobs as an established fact.\n\nSpeaker notes:\n\nExplain the relationship between entry-level work, mentorship, repeated practice and professional expertise.\n\nDiscuss how changing workplace structures could affect what universities need to provide before graduation.\n\nIntroduce the importance of investigating actual employer expectations through multiple sources."
+    }
+  },
+  {
+    "title": "Frequent AI use does not guarantee AI literacy",
+    "body": "<div class=\"columns \"><div><p class=\"eyebrow\">Exploratory observations</p><ul><li>Credible sources can be difficult to identify.</li><li>Generated references need verification.</li><li>Course expectations for AI use may vary.</li><li>Sophisticated tasks may appear early in study.</li><li>Access, prior knowledge and confidence differ.</li></ul></div><div><p class=\"eyebrow\">Implications to investigate</p><ul><li>Understand students’ existing knowledge.</li><li>Identify shared introductory support.</li><li>Develop discipline-specific approaches.</li><li>Connect teaching to institutional resources.</li></ul></div></div><div class=\"sequence compact\"><div><span>01</span><strong>Shared foundations</strong></div><div><span>02</span><strong>Discipline-specific application</strong></div><div><span>03</span><strong>Independent professional judgement</strong></div></div><div class=\"question\">What minimum AI literacy should every SCD student develop, regardless of programme?</div>",
+    "cls": "",
+    "status": "Exploratory observations · proposed educational progression",
+    "section": 3,
+    "notes": {
+      "title": "Frequent AI use does not guarantee AI literacy",
+      "script": "The Library consultation helps distinguish frequent tool use from information literacy, verification and independent judgement. The proposed progression starts with shared foundations, then connects these to disciplinary practice. Direct student engagement is needed to understand variation in access, prior knowledge and confidence. These observations identify questions for investigation; they do not diagnose the whole student population.",
+      "notes": [
+        "Draw on the RMIT Library consultation.",
+        "Explain the distinction between frequent tool use, information literacy, verification skills and independent judgement.",
+        "These observations require further investigation through direct engagement with students."
+      ],
+      "presenter": "Han",
+      "estimatedSeconds": 90,
+      "transition": "Next: Why is forecasting part of curriculum research?",
+      "source": "Supplied project brief; internal working materials, not independently verified.",
+      "qualification": "Exploratory observations · proposed educational progression",
+      "suppliedSlideBrief": "Title:\nFrequent AI use does not guarantee AI literacy\n\nSupporting observations:\n\n- Students may struggle to identify credible sources.\n- AI-generated references may require additional verification.\n- Expectations surrounding AI use can vary across courses.\n- Some students encounter sophisticated AI tasks early in their studies.\n- Differences in access, prior knowledge and confidence may affect learning.\n\nImplications for SCD:\n\n- Investigate students' existing knowledge.\n- Identify opportunities for common introductory support.\n- Develop discipline-specific approaches.\n- Connect teaching with existing institutional resources.\n\nResearch question:\n\nWhat minimum level of AI literacy should every SCD student develop, regardless of programme?\n\nVisual direction:\n\nUse a structured editorial layout with a strong headline.\n\nCreate a conceptual learning progression:\n\nShared foundations\n→ Discipline-specific application\n→ Independent professional judgement\n\nShow this as a proposed educational progression.\n\nOptional image placeholder:\n\n[IMAGE — RMIT Library AI literacy resource or learning material]\n\nSpeaker notes:\n\nDraw on the RMIT Library consultation.\n\nExplain the distinction between frequent tool use, information literacy, verification skills and independent judgement.\n\nThese observations require further investigation through direct engagement with students."
+    }
+  },
+  {
+    "title": "Why is forecasting part of curriculum research?",
+    "body": "<p class=\"intro\">Today’s curriculum decisions affect graduates entering industry several years from now.</p><div class=\"columns \"><div><svg viewBox=\"0 0 800 430\" role=\"img\" aria-label=\"Plausible futures, without probability or numerical projection\"><title>Plausible futures, without probability or numerical projection</title><g stroke=\"#000054\" stroke-width=\"2\" fill=\"none\"><path d=\"M55 210C280 210 330 55 610 55M55 210C280 210 330 155 610 155M55 210C280 210 330 265 610 265M55 210C280 210 330 370 610 370\"/></g><rect x=\"45\" y=\"200\" width=\"20\" height=\"20\" fill=\"#E60028\"/><g fill=\"#E60028\"><circle cx=\"610\" cy=\"55\" r=\"6\"/><circle cx=\"610\" cy=\"155\" r=\"6\"/><circle cx=\"610\" cy=\"265\" r=\"6\"/><circle cx=\"610\" cy=\"370\" r=\"6\"/></g><text x=\"20\" y=\"250\" fill=\"#000054\" font-size=\"22\">Present</text><text x=\"640\" y=\"62\" font-size=\"25\">A</text><text x=\"640\" y=\"162\" font-size=\"25\">B</text><text x=\"640\" y=\"272\" font-size=\"25\">C</text><text x=\"640\" y=\"377\" font-size=\"25\">D</text></svg></div><div><div class=\"future-list\"><p><b>A / Rapid advancement</b><span>Creative work and roles may change substantially.</span></p><p><b>B / Persistent limitations</b><span>Some human capabilities may remain difficult to automate.</span></p><p><b>C / Uneven adoption</b><span>Capability may outpace economic and professional adoption.</span></p><p><b>D / Social and institutional influence</b><span>Regulation, culture, education and organisation shape use.</span></p></div></div></div><div class=\"question\">Recommendations need to remain useful across several plausible futures.</div>",
+    "cls": "",
+    "status": "Conceptual scenarios · exact literature references pending",
+    "section": 4,
+    "notes": {
+      "title": "Why is forecasting part of curriculum research?",
+      "script": "Readings introduce contrasting perspectives, including those associated with Ray Kurzweil, Gary Marcus and Rodney Brooks. Technical capability and adoption are different questions. Instrumental, deterministic, substantive and constructivist-critical views also help us examine assumptions about technology and human agency. These branches are conceptual alternatives, not predictions or probabilities. Exact references must be added before circulation.",
+      "notes": [
+        "Introduce contrasting perspectives explored through readings, including Ray Kurzweil, Gary Marcus and Rodney Brooks.",
+        "Discuss the difference between technical capability and real-world adoption.",
+        "Mention instrumental, deterministic, substantive and constructivist-critical views of technology where useful.",
+        "Explain why the research should examine assumptions underlying predictions.",
+        "Do not invent direct quotations or bibliographic references.",
+        "TODO-VERIFY:\nAdd exact references to the relevant literature before circulation."
+      ],
+      "presenter": "Renick",
+      "estimatedSeconds": 90,
+      "transition": "Next: Exploring the Delphi method",
+      "source": "Supplied summary of foundational readings on AI development, technological perspectives and forecasting; TODO-VERIFY exact references.",
+      "qualification": "Conceptual scenarios · exact literature references pending",
+      "suppliedSlideBrief": "Title:\nWhy is forecasting part of curriculum research?\n\nPrimary statement:\n\nCurriculum decisions made today will affect graduates entering an industry several years from now.\n\nPresent four perspectives on future AI development.\n\nRapid technological advancement\nCreative production and professional roles may change substantially within a short period.\n\nPersistent technical limitations\nSome human capabilities and forms of expertise may remain difficult to automate.\n\nUneven adoption\nTechnical capability may advance faster than institutional, economic or professional adoption.\n\nSocial and institutional influence\nRegulation, education, culture and organisational choices may shape how AI is used.\n\nKey takeaway:\n\nOur recommendations need to remain useful across several plausible futures.\n\nVisual direction:\n\nCreate a branching future diagram originating from the present.\n\nShow several plausible development trajectories.\n\nUse conceptual lines without numerical axes, probability values or invented projections.\n\nUse research-publication-style annotations.\n\nSpeaker notes:\n\nIntroduce contrasting perspectives explored through readings, including Ray Kurzweil, Gary Marcus and Rodney Brooks.\n\nDiscuss the difference between technical capability and real-world adoption.\n\nMention instrumental, deterministic, substantive and constructivist-critical views of technology where useful.\n\nExplain why the research should examine assumptions underlying predictions.\n\nDo not invent direct quotations or bibliographic references.\n\nTODO-VERIFY:\nAdd exact references to the relevant literature before circulation."
+    }
+  },
+  {
+    "title": "Exploring the Delphi method",
+    "body": "<p class=\"intro\">Structured informed judgement through repeated questioning, feedback and reconsideration.</p><div class=\"sequence delphi\"><div><span>01</span><strong>Select expertise</strong></div><div><span>02</span><strong>Independent responses</strong></div><div><span>03</span><strong>Synthesise disagreement</strong></div><div><span>04</span><strong>Structured feedback</strong></div><div><span>05</span><strong>Reconsideration</strong></div><div><span>06</span><strong>Analyse uncertainty</strong></div></div><div class=\"iteration\">↶ Feedback supports reconsideration; disagreement remains evidence.</div><div class=\"horizons five\"><p><b>1 year</b>Immediate developments</p><p><b>2 years</b>Teaching adjustments</p><p><b>5 years</b>Curriculum and graduates</p><p><b>10 years</b>Structural industry change</p><p><b>20 years</b>Longer-term possibilities</p></div><div class=\"question\">Under consideration: nearer-horizon Delphi forecasting, supported by longer-term scenario development.</div>",
+    "cls": "",
+    "status": "Method under consideration · feasibility being assessed",
+    "section": 4,
+    "notes": {
+      "title": "Exploring the Delphi method",
+      "script": "Delphi is of interest where relevant expertise is distributed and existing evidence cannot resolve uncertain questions. Independent responses are synthesised, fed back and reconsidered across rounds. We are interested in the reasoning and persistent disagreements as much as convergence. The feasibility of different forecasting horizons is still being assessed. The horizon labels distinguish planning questions; they do not quantify reliability.",
+      "notes": [
+        "Explain why the Delphi approach is of interest when expertise is distributed across disciplines and uncertain questions cannot be answered through existing evidence alone.",
+        "Emphasise that disagreement and reasoning may be as informative as convergence.",
+        "Explain that the feasibility of different forecasting horizons remains under investigation."
+      ],
+      "presenter": "Renick",
+      "estimatedSeconds": 105,
+      "transition": "Next: Testing the research instruments",
+      "source": "Supplied project brief; internal working materials, not independently verified.",
+      "qualification": "Method under consideration · feasibility being assessed",
+      "suppliedSlideBrief": "Title:\nExploring the Delphi method\n\nDefinition:\n\nThe Delphi method is a structured approach to gathering informed judgements through multiple rounds of questioning, feedback and reconsideration.\n\nCreate an editable process diagram:\n\n01 — Select relevant expertise\n02 — Collect independent responses\n03 — Synthesise responses and disagreements\n04 — Provide structured feedback\n05 — Invite reconsideration\n06 — Analyse patterns and uncertainty\n\nAdd a forecasting horizon diagram:\n\n1 year — Immediate developments\n2 years — Near-term teaching adjustments\n5 years — Curriculum and graduate preparedness\n10 years — Structural industry changes\n20 years — Longer-term possibilities\n\nMethod under consideration:\n\nDelphi forecasting for nearer horizons, supported by scenario development for longer-term uncertainty.\n\nVisual direction:\n\nCombine a structured iterative process with a horizontal forecasting timeline.\n\nUse restrained animation to reveal the process.\n\nThe timeline should communicate differing planning horizons without implying precise forecasting reliability.\n\nSpeaker notes:\n\nExplain why the Delphi approach is of interest when expertise is distributed across disciplines and uncertain questions cannot be answered through existing evidence alone.\n\nEmphasise that disagreement and reasoning may be as informative as convergence.\n\nExplain that the feasibility of different forecasting horizons remains under investigation."
+    }
+  },
+  {
+    "title": "Testing the research instruments",
+    "body": "<div class=\"columns \"><div><div class=\"experiment-stat\"><b>04</b><p>initial synthetic<br>Delphi experiments</p></div><ul><li>Pilot questionnaires and panel composition.</li><li>Locate ambiguity and overlapping questions.</li><li>Test horizons before human participation.</li></ul></div><div><p class=\"eyebrow\">Preliminary methodological observations</p><ul><li>Apparent convergence towards conservative positions.</li><li>Numerical estimates may imply unjustified precision.</li><li>Some questions captured overlapping concepts.</li><li>Long-range responses depended on disruptive assumptions.</li><li>General AI expertise may lack creative context.</li></ul></div></div><div class=\"placeholder\" data-todo=\"TODO-DATA\"><b>[DATA PLACEHOLDER]</b><p>Verified comparison of the synthetic Delphi experiments, following researcher review.</p></div><div class=\"question\">Synthetic responses cannot establish expert consensus or verify what human experts believe.</div>",
+    "cls": "",
+    "status": "Synthetic methodological pilots · outputs under review",
+    "section": 4,
+    "notes": {
+      "title": "Testing the research instruments",
+      "script": "These experiments used AI-generated personas informed by publicly documented expert perspectives. They were designed to test the instrument and method behaviour, not to establish forecasts. Outputs are being reviewed for errors and questionable claims. The observations shown are preliminary methodological observations from that review. They cannot be treated as evidence of what human experts think.",
+      "notes": [
+        "Explain that the experiments used AI-generated personas informed by publicly documented expert perspectives.",
+        "The aim was to examine research design, question construction and method behaviour.",
+        "The team is reviewing the outputs for errors, questionable claims and methodological limitations.",
+        "Maintain a clear distinction between synthetic experimentation and human participant research."
+      ],
+      "presenter": "Renick",
+      "estimatedSeconds": 95,
+      "transition": "Next: How the experiments are shaping our research design",
+      "source": "Supplied project brief; internal working materials, not independently verified.",
+      "qualification": "Synthetic methodological pilots · outputs under review",
+      "suppliedSlideBrief": "Title:\nTesting the research instruments\n\nProminent numerical statement:\n\n04 initial synthetic Delphi experiments\n\nPurpose:\n\n- Pilot questionnaire designs.\n- Explore the influence of panel composition.\n- Identify ambiguous or overlapping questions.\n- Investigate different forecasting horizons.\n- Identify weaknesses before involving human participants.\n\nPreliminary methodological observations:\n\n- Responses appeared to converge towards conservative positions.\n- Numerical estimates may create unjustified precision.\n- Some questions captured overlapping concepts.\n- Longer-term predictions were sensitive to disruptive assumptions.\n- General AI expertise may provide insufficient creative industry context.\n\nImportant qualification:\n\nSynthetic responses cannot establish expert consensus or verify what human experts believe.\n\nVisual direction:\n\nUse oversized numerical typography alongside a concise experimental summary.\n\nInclude a replaceable horizontal or vertical figure area.\n\n[DATA PLACEHOLDER]\nInsert verified comparison of synthetic Delphi experiments after researcher review.\n\nDo not generate fictional experimental graphs, results or simulated quotations.\n\nSpeaker notes:\n\nExplain that the experiments used AI-generated personas informed by publicly documented expert perspectives.\n\nThe aim was to examine research design, question construction and method behaviour.\n\nThe team is reviewing the outputs for errors, questionable claims and methodological limitations.\n\nMaintain a clear distinction between synthetic experimentation and human participant research."
+    }
+  },
+  {
+    "title": "How the experiments are shaping our research design",
+    "body": "<table><thead><tr><th>Issue identified</th><th>Proposed refinement</th></tr></thead><tbody><tr><td>Limited creative expertise</td><td>Include creative practitioners with AI knowledge.</td></tr><tr><td>Limited educational perspectives</td><td>Include creative higher education expertise.</td></tr><tr><td>Conservative convergence</td><td>Test smaller panels with strongly contrasting positions.</td></tr><tr><td>Restrictive numerical questions</td><td>Develop open-ended, non-leading questions.</td></tr><tr><td>Ambiguous human involvement</td><td>Separate responsibility, review effort and decision authority.</td></tr><tr><td>Long-term uncertainty</td><td>Explore scenarios and disruptive developments.</td></tr></tbody></table><div class=\"panel-strip\"><p><b>100</b>AI thinkers</p><p><b>100</b>creative industry</p><p><b>100</b>creative higher education</p><p><b>20</b>contrasting positions</p><p><b>30</b>proposed open questions</p></div><p class=\"caption\">Proposed synthetic panel variations and question bank — not recruited human participants.</p>",
+    "cls": "",
+    "status": "Proposed refinements · synthetic directories, not recruitment",
+    "section": 4,
+    "notes": {
+      "title": "How the experiments are shaping our research design",
+      "script": "The candidate directories contain real people whose published perspectives may inform synthetic persona development. None of these counts represents recruited human participants. Proposed variations compare three directories of one hundred and one panel of twenty contrasting positions. A bank of thirty open-ended questions addresses creative work, learning, judgement and employability. We will use the pilots to decide what is practical for a human study.",
+      "notes": [
+        "Clarify that the directories consist of real people whose published perspectives may inform synthetic persona development.",
+        "They have not been recruited as human participants.",
+        "Explain the proposal to compare different synthetic panel compositions and question formats before determining what is practical for human participants.",
+        "The open-ended question bank is intended to support medium-term forecasting while allowing respondents to discuss other time horizons."
+      ],
+      "presenter": "Han",
+      "estimatedSeconds": 105,
+      "transition": "Next: Bringing the research strands together",
+      "source": "Supplied project brief; internal working materials, not independently verified.",
+      "qualification": "Proposed refinements · synthetic directories, not recruitment",
+      "suppliedSlideBrief": "Title:\nHow the experiments are shaping our research design\n\nCreate a two-column table headed:\n\nIssue identified\nProposed refinement\n\nInclude the following rows:\n\nLimited creative expertise\nInclude creative practitioners with AI knowledge.\n\nLimited educational perspectives\nInclude experts in creative higher education.\n\nConservative convergence\nTest smaller panels with strongly contrasting positions.\n\nRestrictive numerical questions\nDevelop open-ended, non-leading questions.\n\nAmbiguous human involvement\nSeparate responsibility, review effort and decision-making authority.\n\nLong-term uncertainty\nExplore scenarios and disruptive developments.\n\nSupporting information:\n\nProposed synthetic panel variations:\n\n100 AI researchers and thinkers\n100 creative industry experts\n100 creative higher education experts\n20 individuals representing contrasting positions\n\nQuestionnaire development:\n\n30 proposed open-ended questions addressing creative work, learning, judgement and employability.\n\nVisual direction:\n\nUse a structured editorial comparison table.\n\nPlace the panel variations in a secondary typographic strip or compact numerical composition.\n\nAvoid displaying the panel sizes as participation counts or confirmed recruitment.\n\nIf the complete content becomes too dense, move additional panel descriptions into speaker notes.\n\nSpeaker notes:\n\nClarify that the directories consist of real people whose published perspectives may inform synthetic persona development.\n\nThey have not been recruited as human participants.\n\nExplain the proposal to compare different synthetic panel compositions and question formats before determining what is practical for human participants.\n\nThe open-ended question bank is intended to support medium-term forecasting while allowing respondents to discuss other time horizons."
+    }
+  },
+  {
+    "title": "Bringing the research strands together",
+    "body": "<div class=\"integration\"><div class=\"strands\"><div class=\"strand \"><span>01</span><div><b>Literature and evidence review</b><p>Known evidence and uncertainty</p></div><small>Underway</small></div><div class=\"strand \"><span>02</span><div><b>Forecasting and scenarios</b><p>Developments to prepare for</p></div><small>In development</small></div><div class=\"strand planned\"><span>03</span><div><b>Curriculum mapping</b><p>What SCD currently teaches</p></div><small>Planned</small></div><div class=\"strand \"><span>04</span><div><b>Staff consultations</b><p>Teaching and assessment in practice</p></div><small>Initial round complete</small></div><div class=\"strand planned\"><span>05</span><div><b>Student research</b><p>Experiences, understanding and needs</p></div><small>Planned</small></div><div class=\"strand planned\"><span>06</span><div><b>Industry and employment</b><p>Professional expectations</p></div><small>Planned</small></div></div><div class=\"merge\" aria-hidden=\"true\">⟶</div><div class=\"synthesis\"><h3>Integrated<br>analysis</h3><p>Alignment, gaps,<br>emerging risks<br>and opportunities.</p><div class=\"down\">↓</div><h3>Evidence-informed<br>recommendations<br>for SCD</h3></div></div>",
+    "cls": "",
+    "status": "Working mixed-methods framework · planned activities distinguished",
+    "section": 4,
+    "notes": {
+      "title": "Bringing the research strands together",
+      "script": "Forecasting connects to the original mapping objectives by testing the conditions against which current teaching may need to be assessed. We will bring together curriculum, student experience, staff practice and employment evidence, alongside plausible future developments. The diagram distinguishes current work from planned research. The mixed-methods design remains subject to feasibility, ethics requirements and the quality of available evidence.",
+      "notes": [
+        "Explain how the forecasting work connects to the original mapping objectives.",
+        "The research will compare what is currently taught, what students experience, what industry expects and what future changes could affect those expectations.",
+        "The proposed mixed-methods design will be refined according to feasibility and available evidence."
+      ],
+      "presenter": "Han",
+      "estimatedSeconds": 85,
+      "transition": "Next: Priorities for the next research phase",
+      "source": "Supplied project brief; internal working materials, not independently verified.",
+      "qualification": "Working mixed-methods framework · planned activities distinguished",
+      "suppliedSlideBrief": "Title:\nBringing the research strands together\n\nCreate a central research framework diagram.\n\nSix research strands:\n\n01 — Literature and evidence review\nWhat is known and where uncertainty remains.\n\n02 — Forecasting and scenarios\nWhat developments we may need to prepare for.\n\n03 — Curriculum mapping\nWhat SCD currently teaches.\n\n04 — Staff consultations\nHow teaching and assessment occur in practice.\n\n05 — Student research\nWhat students experience, understand and need.\n\n06 — Industry and employment research\nWhat graduates may be expected to do professionally.\n\nAll six strands contribute to:\n\nIntegrated analysis\n\nIdentify alignment, gaps, emerging risks and opportunities.\n\nFinal output:\n\nEvidence-informed recommendations for SCD.\n\nVisual direction:\n\nThis should be one of the most carefully designed diagrams in the deck.\n\nCreate a clear, editable SVG or HTML relationship diagram.\n\nUse a convergence structure with the six strands feeding into integrated analysis and then recommendations.\n\nEnsure labels remain legible.\n\nAvoid excessive intersecting lines.\n\nVisually distinguish planned research activities from activities already underway.\n\nSpeaker notes:\n\nExplain how the forecasting work connects to the original mapping objectives.\n\nThe research will compare what is currently taught, what students experience, what industry expects and what future changes could affect those expectations.\n\nThe proposed mixed-methods design will be refined according to feasibility and available evidence."
+    }
+  },
+  {
+    "title": "Priorities for the next research phase",
+    "body": "<p class=\"intro\">Proposed activities / January–March 2027</p><div class=\"workplan\"><div><span>01</span><h3>Design and forecasting</h3><p>Refine Year 1 questions and methods; review experiments and test revised panels.</p></div><div><span>02</span><h3>Human participant preparation</h3><p>Develop participant information, question rationale and a Delphi procedure.</p></div><div><span>03</span><h3>Mapping and engagement</h3><p>Pilot a coding framework; identify further staff, student and industry perspectives.</p></div><div><span>04</span><h3>Ethics, dissemination and reporting</h3><p>Progress approvals, paper outlines, publication opportunities and monthly documentation.</p></div></div><p class=\"caption\"><span data-todo=\"TODO-DATA\">Confirm activity scheduling and dates.</span> Human participant research is subject to appropriate ethics approval.</p>",
+    "cls": "",
+    "status": "Proposed work plan · scheduling to confirm",
+    "section": 5,
+    "notes": {
+      "title": "Priorities for the next research phase",
+      "script": "The next phase needs to turn emerging questions into a practical evidence-gathering plan. We propose refining the scope and methods, reviewing synthetic experiments, preparing the human participant procedure and piloting curriculum coding. Engagement, ethics preparation, dissemination and monthly reporting continue alongside this work. Individual month allocations have not been confirmed. Any human participant research remains subject to appropriate ethics approval.",
+      "notes": [
+        "Explain that these priorities represent a proposed work plan.",
+        "Human participant research remains subject to appropriate ethics approval.",
+        "The next phase should establish practical methods for collecting evidence and testing the emerging research questions."
+      ],
+      "presenter": "Renick",
+      "estimatedSeconds": 105,
+      "transition": "Next: What will the research deliver?",
+      "source": "Supplied project brief; internal working materials, not independently verified.",
+      "qualification": "Proposed work plan · scheduling to confirm",
+      "suppliedSlideBrief": "Title:\nPriorities for the next research phase\n\nSubtitle:\nProposed activities | January–March 2027\n\nPresent the following workstreams:\n\nResearch design\nRefine research questions, scope and feasible Year 1 methods.\n\nForecasting\nReview synthetic Delphi results and test revised panels and questions.\n\nHuman participant research\nDevelop participant information, question rationale and a proposed Delphi procedure.\n\nCurriculum mapping\nDevelop a coding framework and pilot selected course materials.\n\nStakeholder engagement\nIdentify further staff, student and industry perspectives.\n\nResearch ethics\nProgress relevant documentation and approvals.\n\nDissemination\nDevelop preliminary paper outlines and identify suitable publication opportunities.\n\nReporting\nMaintain monthly progress updates and research documentation.\n\nVisual direction:\n\nCreate a structured work plan or roadmap.\n\nGroup activities into coherent workstreams.\n\nIf using a January–March timeline, treat individual month allocations as provisional.\n\nDo not invent confirmed deadlines or dependencies.\n\nAdd editable placeholders for dates where required.\n\n[TODO-DATA — Confirm activity scheduling]\n\nSpeaker notes:\n\nExplain that these priorities represent a proposed work plan.\n\nHuman participant research remains subject to appropriate ethics approval.\n\nThe next phase should establish practical methods for collecting evidence and testing the emerging research questions."
+    }
+  },
+  {
+    "title": "What will the research deliver?",
+    "body": "<div class=\"columns wide-left\"><div><p class=\"eyebrow\">For the School of Communication & Design</p><ul><li>Baseline map of AI teaching and learning.</li><li>Curriculum gaps and existing good practices.</li><li>AI literacy and discipline-specific competencies.</li><li>Teaching and assessment guidance.</li><li>Graduate employability insights.</li><li>Proposed three-year strategic roadmap.</li></ul></div><div><div class=\"mock-cover\" data-todo=\"TODO-CONTENT\"><small>ILLUSTRATIVE PROPOSED OUTPUT</small><h3>AI teaching,<br>learning &amp;<br>creative futures</h3><p>Curriculum mapping<br>Recommendations &amp; strategic roadmap</p><b>SCD / Research</b></div></div></div><div class=\"publication-strip\"><b>Potential research contributions</b><p>AI literacy beyond tools · human judgement · foundational skills and professional development · synthetic Delphi · planning under uncertainty.</p></div>",
+    "cls": "",
+    "status": "Expected institutional outputs · publication topics provisional",
+    "section": 5,
+    "notes": {
+      "title": "What will the research deliver?",
+      "script": "The institutional value is a usable baseline and recommendations for programme managers, teaching staff and leadership. The map should identify both gaps and existing strengths. The roadmap is intended to support practical planning over three years. Possible publication and conference topics depend on the quality of the eventual evidence and suitable opportunities; they are not accepted outputs. The document cover is illustrative, not an existing report.",
+      "notes": [
+        "Explain how the findings could support programme managers, teaching staff, academic leadership and institutional planning.",
+        "Clarify that publication topics are provisional and will depend on the strength of available evidence and suitable publication opportunities."
+      ],
+      "presenter": "Renick",
+      "estimatedSeconds": 100,
+      "transition": "Next: What will help the research succeed?",
+      "source": "Supplied project brief; internal working materials, not independently verified.",
+      "qualification": "Expected institutional outputs · publication topics provisional",
+      "suppliedSlideBrief": "Title:\nWhat will the research deliver?\n\nOrganise the slide into two areas.\n\nFor the School of Communication & Design:\n\n- A baseline map of AI teaching and learning.\n- Identification of curriculum gaps and existing good practices.\n- Recommendations for AI literacy and discipline-specific competencies.\n- Guidance for teaching and assessment.\n- Insights into graduate employability.\n- A proposed three-year strategic roadmap.\n\nFor the wider research community:\n\nPotential publications and conference presentations exploring:\n\n- AI literacy beyond generative tools.\n- Human judgement in AI-assisted creative practice.\n- Foundational skills and professional development.\n- Synthetic Delphi methodology.\n- Curriculum planning under technological uncertainty.\n\nVisual direction:\n\nGive institutional deliverables greater visual prominence than publication opportunities.\n\nConsider an editorial composition resembling a research publication cover, with replaceable mock document thumbnails.\n\nOptional placeholders:\n\n[DOCUMENT — Curriculum mapping report]\n[DOCUMENT — Recommendations and strategic roadmap]\n\nIf mock covers are created, identify them as illustrative proposed outputs.\n\nSpeaker notes:\n\nExplain how the findings could support programme managers, teaching staff, academic leadership and institutional planning.\n\nClarify that publication topics are provisional and will depend on the strength of available evidence and suitable publication opportunities."
+    }
+  },
+  {
+    "title": "What will help the research succeed?",
+    "body": "<div class=\"support-head\"><span>Access</span><span>Participation</span><span>Prioritisation</span></div><table><thead><tr><th>Research challenge</th><th>Possible institutional support</th></tr></thead><tbody><tr><td>Rapid changes in AI capabilities</td><td>Review assumptions and monitor developments.</td></tr><tr><td>Limited visibility of teaching practices</td><td>Facilitate access to staff and teaching materials.</td></tr><tr><td>Variation across disciplines</td><td>Support programme-level consultation and validation.</td></tr><tr><td>Access to industry perspectives</td><td>Identify partners, employers and advisory boards.</td></tr><tr><td>Student participation</td><td>Support appropriate recruitment after ethics approval.</td></tr><tr><td>Breadth within the funded year</td><td>Confirm priorities and the most valuable deliverables.</td></tr></tbody></table>",
+    "cls": "",
+    "status": "Potential support areas · subject to discussion",
+    "section": 5,
+    "notes": {
+      "title": "What will help the research succeed?",
+      "script": "Leadership can help by connecting the research to relevant people and materials, supporting appropriate participation and confirming which outputs matter most. These are practical areas for discussion rather than a list of critical project risks. We welcome guidance on balancing the breadth of the research with the time and resources available.",
+      "notes": [
+        "Explain where academic leadership can help remove practical barriers.",
+        "Invite guidance on balancing the breadth of the research with the available time and resources.",
+        "These are potential areas of support, subject to discussion."
+      ],
+      "presenter": "Renick",
+      "estimatedSeconds": 95,
+      "transition": "Next: Discussion and feedback",
+      "source": "Supplied project brief; internal working materials, not independently verified.",
+      "qualification": "Potential support areas · subject to discussion",
+      "suppliedSlideBrief": "Title:\nWhat will help the research succeed?\n\nCreate a structured comparison of research challenges and possible institutional support.\n\nRapid changes in AI capabilities\nEstablish a process for reviewing assumptions and monitoring developments.\n\nLimited visibility of teaching practices\nFacilitate access to relevant staff and teaching materials.\n\nVariation across disciplines\nSupport programme-level consultation and validation.\n\nAccess to industry perspectives\nIdentify industry partners, employers and advisory boards.\n\nStudent participation\nSupport appropriate recruitment following ethics approval.\n\nBroad research scope within a funded year\nConfirm priorities and agree on the most valuable deliverables.\n\nVisual direction:\n\nUse a restrained, management-facing composition.\n\nMake the potential requests for support easy to identify.\n\nHighlight the following three areas:\n\nAccess\nParticipation\nPrioritisation\n\nAvoid framing every challenge as a critical project risk.\n\nSpeaker notes:\n\nExplain where academic leadership can help remove practical barriers.\n\nInvite guidance on balancing the breadth of the research with the available time and resources.\n\nThese are potential areas of support, subject to discussion."
+    }
+  },
+  {
+    "title": "Discussion and feedback",
+    "body": "<div class=\"discussion-list\"><div><span>01</span><p>Which research outcomes would be most valuable to SCD over the next 12 months?</p></div><div><span>02</span><p>Which programmes or courses should we prioritise for the curriculum mapping pilot?</p></div><div><span>03</span><p>Which human capabilities should SCD prioritise as AI becomes more capable?</p></div><div><span>04</span><p>Which industry partners could help investigate changing expectations of graduates?</p></div><div><span>05</span><p>How can recommendations be practical for programme managers and teaching staff?</p></div></div><div class=\"discussion-end\"><p>Dr Renick Bell · Han Ly<br>SCD AI Mapping Research · RMIT University Vietnam</p><span data-todo=\"TODO-CONTENT\">[LINK — Research SharePoint site]</span></div>",
+    "cls": "navy discussion",
+    "status": "Leadership discussion · 15 minutes",
+    "section": 6,
+    "notes": {
+      "title": "Discussion and feedback",
+      "script": "Thank you for supporting this research. We would welcome your perspectives on the most valuable outcomes, where to begin the mapping pilot and which human capabilities deserve particular attention. Connections to industry partners and advice on practical implementation will help us prioritise the next phase. We have reserved fifteen minutes for this discussion.",
+      "notes": [
+        "Thank the academic leadership team for their support.",
+        "Invite discussion and prioritisation of the next research phase.",
+        "Allow approximately 15 minutes for feedback and questions."
+      ],
+      "presenter": "Both",
+      "estimatedSeconds": 900,
+      "transition": "",
+      "source": "Supplied project brief; internal working materials, not independently verified.",
+      "qualification": "Leadership discussion · 15 minutes",
+      "suppliedSlideBrief": "Title:\nDiscussion and feedback\n\nDisplay the following questions:\n\n01\nWhich research outcomes would be most valuable to SCD over the next 12 months?\n\n02\nWhich programmes or courses should we prioritise when piloting the curriculum mapping process?\n\n03\nWhich human capabilities should SCD prioritise developing as AI becomes more capable?\n\n04\nWhich industry partners could help us investigate changing expectations of graduates?\n\n05\nHow can we ensure that the recommendations are practical for programme managers and teaching staff?\n\nClosing information:\n\nDr Renick Bell\nHan Ly\n\nSCD AI Mapping Research\nRMIT University Vietnam\n\nOptional placeholder:\n\n[LINK OR QR CODE — Research SharePoint site]\n\nVisual direction:\n\nReturn to the visual language of the opening slide.\n\nUse a strong navy or red background with accessible contrasting typography.\n\nPresent the five questions as an elegant numbered editorial list.\n\nKeep the slide readable while it remains on screen during the discussion.\n\nDo not create a separate thank-you slide.\n\nSpeaker notes:\n\nThank the academic leadership team for their support.\n\nInvite discussion and prioritisation of the next research phase.\n\nAllow approximately 15 minutes for feedback and questions."
+    }
+  }
+]
