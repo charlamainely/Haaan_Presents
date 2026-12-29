@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f2">
+  <meta name="description" content="A personal collection of presentations, reports, writing, and things worth sharing.">
+  <title>haaan / a work in progress</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="files.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="#" aria-label="haaan home">haaan<span class="brand-dot">.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#" class="nav-home">Home</a>
+      <a href="#library">Library <span class="nav-count" id="nav-count">0</span></a>
+      <a href="#about">About <span aria-hidden="true">↗</span></a>
+    </nav>
+    <span class="header-note"><span class="status-dot"></span> Always a work in progress</span>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">A LITTLE CORNER OF THE INTERNET</p>
+        <h1 id="hero-title">Good work deserves<br>a place to <span>live.</span></h1>
+        <p class="hero-description">A home for my presentations, ideas, and things I make.<br class="desktop-break"> Collected in one place. Ready to open, revisit, and share.</p>
+        <a class="primary-link" href="#library">Explore the library <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="desk-art" aria-hidden="true">
+        <div class="paper paper-back"><div class="paper-line"></div><div class="paper-line short"></div></div>
+        <div class="paper paper-middle"><span class="art-small">NOTES & IDEAS</span><div class="scribble">a little<br>something<br>worth keeping.</div></div>
+        <div class="paper paper-front"><span class="art-small">THE COLLECTION</span><div class="art-asterisk">✳</div><div class="art-bottom"><span>Made to be shared.</span><span>↗</span></div></div>
+        <div class="art-caption">a growing collection, one file at a time</div>
+      </div>
+    </section>
+
+    <section class="library" id="library" aria-labelledby="library-title">
+      <div class="section-heading"><div><p class="eyebrow">THE SHELF</p><h2 id="library-title">A few things I've made<span>.</span></h2></div><span class="file-total" id="file-total">0 files & counting</span></div>
+      <div class="library-toolbar">
+        <div class="filters" role="group" aria-label="Filter files by category">
+          <button type="button" class="filter active" data-category="all" aria-pressed="true">Everything <span id="all-count">0</span></button>
+          <button type="button" class="filter" data-category="presentations" aria-pressed="false">Presentations</button>
+          <button type="button" class="filter" data-category="reports" aria-pressed="false">Reports</button>
+          <button type="button" class="filter" data-category="writing" aria-pressed="false">Writing</button>
+          <button type="button" class="filter" data-category="public" aria-pressed="false">Public files</button>
+        </div>
+        <span class="view-label" aria-hidden="true">▦ <span>Gallery view</span></span>
+      </div>
+      <div class="file-grid" id="file-grid" aria-live="polite"></div>
+      <div class="empty-state" id="empty-state">
+        <span class="empty-icon" aria-hidden="true">＋</span>
+        <h3>A little space for what's next.</h3>
+        <p>Your collection starts with the first file.<br>Presentations, reports, notes — they'll all find a home here.</p>
+        <span class="empty-label">EMPTY SHELF, ENDLESS POSSIBILITIES</span>
+      </div>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title"><span class="about-mark" aria-hidden="true">✳</span><div><p class="eyebrow">A NOTE ABOUT THIS SPACE</p><h2 id="about-title">Part portfolio. Part personal archive.</h2><p>This is my open shelf for work and ideas: slide decks, useful documents, occasional writing, and whatever comes next. Nothing too formal. Just a place to keep the good stuff.</p></div><span class="about-signoff">Make things.<br>Keep them here.</span></section>
+  </main>
+  <footer><a class="wordmark" href="#">haaan<span class="brand-dot">.</span></a><span>A small home for things I make.</span><a href="#">Back to top ↑</a></footer>
+</body>
+</html>
